@@ -1,0 +1,125 @@
+[
+  {
+    "url": "https://mfd.ru/news/view/?id=2355948",
+    "status": "<urlopen error _ssl.c:1011: The handshake operation timed out>"
+  },
+  {
+    "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20190830.pdf",
+    "last_modified": "Mon, 15 Jun 2026 04:15:33 GMT",
+    "local": "/tmp/cfa_round7_sources/1.pdf",
+    "metadata": [],
+    "excerpts": [],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20191018.pdf",
+    "last_modified": "Fri, 19 Jun 2026 15:04:34 GMT",
+    "local": "/tmp/cfa_round7_sources/2.pdf",
+    "metadata": [],
+    "excerpts": [],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20191206.pdf",
+    "last_modified": "Mon, 22 Jun 2026 10:04:35 GMT",
+    "local": "/tmp/cfa_round7_sources/3.pdf",
+    "metadata": [],
+    "excerpts": [],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20200131.pdf",
+    "last_modified": "Thu, 11 Jun 2026 00:51:21 GMT",
+    "local": "/tmp/cfa_round7_sources/4.pdf",
+    "metadata": [],
+    "excerpts": [],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20200417.pdf",
+    "last_modified": "Mon, 29 Jun 2026 19:10:34 GMT",
+    "local": "/tmp/cfa_round7_sources/5.pdf",
+    "metadata": [
+      "D:20200427102801-04'00'",
+      "D:20200427103147-04'00'"
+    ],
+    "excerpts": [],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://think.ing.com/downloads/pdf/bundle/our-view-on-next-weeks-key-events-040621",
+    "last_modified": "Fri, 11 Dec 2026 14:06:51 GMT",
+    "local": "/tmp/cfa_round7_sources/6.pdf",
+    "metadata": [
+      "D:20261211140651+00'00'",
+      "D:20261211140651+00'00'"
+    ],
+    "excerpts": [],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://think.ing.com/articles/russia-rub-downgraded-on-oil-but-capital-account-may-bring-positive-surprises/",
+    "last_modified": "",
+    "local": "/tmp/cfa_round7_sources/7.html",
+    "metadata": [
+      "        <meta name=\"date_published\" content=\"2020-03-13\" />",
+      "        \"datePublished\": \"2020-03-13\",",
+      "        \"dateModified\": \"2020-03-13\","
+    ],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://think.ing.com/snaps/bank-of-russia-rate-cut-inevitable/",
+    "last_modified": "",
+    "local": "/tmp/cfa_round7_sources/8.html",
+    "metadata": [
+      "        <meta name=\"date_published\" content=\"2020-04-17\" />",
+      "        \"datePublished\": \"2020-04-17\",",
+      "        \"dateModified\": \"2020-04-17\","
+    ],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://think.ing.com/articles/russia-key-rate-preview-long-term-guidance-matters/",
+    "last_modified": "Fri, 11 Dec 2026 14:05:51 GMT",
+    "local": "/tmp/cfa_round7_sources/9.html",
+    "metadata": [
+      "        <meta name=\"date_published\" content=\"2020-01-31\" />",
+      "        \"datePublished\": \"2020-01-31\",",
+      "        \"dateModified\": \"2020-01-31\","
+    ],
+    "status": "downloaded"
+  },
+  {
+    "url": "https://api.rosbank.ru/doc/rkg_060619.pdf/d",
+    "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "url": "https://api.rosbank.ru/doc/rkg_290819.pdf/d",
+    "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "url": "https://api.rosbank.ru/doc/rkg_171019.pdf/d",
+    "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "url": "https://api.rosbank.ru/doc/rkg_051219.pdf/d",
+    "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "url": "https://api.rosbank.ru/doc/rkg_300120.pdf/d",
+    "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "url": "https://api.rosbank.ru/doc/rkg_120320.pdf/d",
+    "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "url": "https://api.rosbank.ru/doc/rkg_160420.pdf/d",
+    "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "url": "https://api.rosbank.ru/doc/rkg_110620.pdf/d",
+    "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  }
+]

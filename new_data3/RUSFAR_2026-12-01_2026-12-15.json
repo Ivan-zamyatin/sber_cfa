@@ -1,0 +1,50 @@
+{
+"history": {
+	"metadata": {
+		"BOARDID": {"type": "string", "bytes": 12, "max_size": 0},
+		"SECID": {"type": "string", "bytes": 36, "max_size": 0},
+		"TRADEDATE": {"type": "date", "bytes": 10, "max_size": 0},
+		"SHORTNAME": {"type": "string", "bytes": 189, "max_size": 0},
+		"NAME": {"type": "string", "bytes": 765, "max_size": 0},
+		"CLOSE": {"type": "double"},
+		"OPEN": {"type": "double"},
+		"HIGH": {"type": "double"},
+		"LOW": {"type": "double"},
+		"VALUE": {"type": "double"},
+		"DURATION": {"type": "int32"},
+		"YIELD": {"type": "double"},
+		"DECIMALS": {"type": "int32"},
+		"CAPITALIZATION": {"type": "double"},
+		"CURRENCYID": {"type": "string", "bytes": 9, "max_size": 0},
+		"DIVISOR": {"type": "double"},
+		"TRADINGSESSION": {"type": "string", "bytes": 3, "max_size": 0},
+		"VOLUME": {"type": "double"},
+		"TRADE_SESSION_DATE": {"type": "date", "bytes": 10, "max_size": 0},
+		"RECALC_DATE": {"type": "date", "bytes": 10, "max_size": 0}
+	},
+	"columns": ["BOARDID", "SECID", "TRADEDATE", "SHORTNAME", "NAME", "CLOSE", "OPEN", "HIGH", "LOW", "VALUE", "DURATION", "YIELD", "DECIMALS", "CAPITALIZATION", "CURRENCYID", "DIVISOR", "TRADINGSESSION", "VOLUME", "TRADE_SESSION_DATE", "RECALC_DATE"], 
+	"data": [
+		["MMIX", "RUSFAR", "2026-12-01", "RUSFAR", "RUSFAR", 14.13, 14.13, 14.13, 14.13, 716996555000, null, null, 2, null, "RUB", null, "3", null, "2026-12-01", null],
+		["MMIX", "RUSFAR", "2026-12-02", "RUSFAR", "RUSFAR", 13.91, 13.91, 13.91, 13.91, 774241197000, null, null, 2, null, "RUB", null, "3", null, "2026-12-02", null],
+		["MMIX", "RUSFAR", "2026-12-03", "RUSFAR", "RUSFAR", 13.71, 13.71, 13.71, 13.71, 1076311189000, null, null, 2, null, "RUB", null, "3", null, "2026-12-03", null],
+		["MMIX", "RUSFAR", "2026-12-04", "RUSFAR", "RUSFAR", 13.83, 13.83, 13.83, 13.83, 1259057412000, null, null, 2, null, "RUB", null, "3", null, "2026-12-04", null],
+		["MMIX", "RUSFAR", "2026-12-07", "RUSFAR", "RUSFAR", 13.75, 13.75, 13.75, 13.75, 785264174000, null, null, 2, null, "RUB", null, "3", null, "2026-12-07", null],
+		["MMIX", "RUSFAR", "2026-12-08", "RUSFAR", "RUSFAR", 13.66, 13.66, 13.66, 13.66, 730078148000, null, null, 2, null, "RUB", null, "3", null, "2026-12-08", null],
+		["MMIX", "RUSFAR", "2026-12-09", "RUSFAR", "RUSFAR", 13.9, 13.9, 13.9, 13.9, 624842663000, null, null, 2, null, "RUB", null, "3", null, "2026-12-09", null],
+		["MMIX", "RUSFAR", "2026-12-10", "RUSFAR", "RUSFAR", 14.16, 14.16, 14.16, 14.16, 778631932000, null, null, 2, null, "RUB", null, "3", null, "2026-12-10", null],
+		["MMIX", "RUSFAR", "2026-12-11", "RUSFAR", "RUSFAR", 14.15, 14.15, 14.15, 14.15, 828644009000, null, null, 2, null, "RUB", null, "3", null, "2026-12-11", null],
+		["MMIX", "RUSFAR", "2026-12-14", "RUSFAR", "RUSFAR", 14.11, 14.11, 14.11, 14.11, 768046237000, null, null, 2, null, "RUB", null, "3", null, "2026-12-14", null],
+		["MMIX", "RUSFAR", "2026-12-15", "RUSFAR", "RUSFAR", 14.1, 14.1, 14.1, 14.1, 726469523000, null, null, 2, null, "RUB", null, "3", null, "2026-12-15", null]
+	]
+},
+"history.cursor": {
+	"metadata": {
+		"INDEX": {"type": "int64"},
+		"TOTAL": {"type": "int64"},
+		"PAGESIZE": {"type": "int64"}
+	},
+	"columns": ["INDEX", "TOTAL", "PAGESIZE"], 
+	"data": [
+		[0, 11, 100]
+	]
+}}

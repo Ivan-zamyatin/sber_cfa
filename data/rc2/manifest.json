@@ -1,0 +1,33 @@
+{
+  "input_sha256": {
+    "ROISfix_block_VII_2011-2026.zip": "5f58630d7471b69d0b1aa5cb2c73acdc609c74e103cfaa248605508ae1b8c7d5",
+    "RUONIA_CBR_publication_2019-2026.zip": "4595f2f68610f2fc0e524e8f875ca27efbec02e61d755d1c66d731dd7622782a",
+    "RUSFAR1M_2026-12-01_2026-12-15.json": "da7ec35a5f4ee98fe873abe5f3c3a57116f352d75763c6c274ce2db49164a1a9",
+    "RUSFAR_2026-12-01_2026-12-15.json": "a3afa7249403ffb2b933521e198dedd003866a374a7e40e822754d3c51b1a2e2",
+    "roisfix_daily_long.csv": "a234ebdf8d58ab7cae7c013769abd6783da7307aab69723c9a10693ff56a1e41",
+    "ruonia_cbr_daily_2019-2026.csv": "3c5833f6a384c281cd6f9e211c6fe21b6a56b885e641203d24eb4c115edb743c"
+  },
+  "tables": {
+    "overnight.parquet": {
+      "columns": 32,
+      "rows": 1969,
+      "sha256": "5fc01ad17ed43a05efb36e7131f678f41bb2110f763ff73c7745e72e9098637d"
+    },
+    "swaps.parquet": {
+      "columns": 34,
+      "reconciliation": {
+        "added_cbr": 26,
+        "added_nfa": 12155,
+        "archive_cbr_fallback": 26,
+        "archive_valid": 27051,
+        "cbonds_only": 0,
+        "missing_archive": 3941,
+        "nfa_cbr_difference": 21,
+        "overlap": 14870
+      },
+      "rows": 81162,
+      "sha256": "8beb7f72d348495da0e400c6eb7d5bbd8d9508e9a1e6f8f591af8a2f82702c72"
+    }
+  },
+  "version": "1.0-rc2"
+}

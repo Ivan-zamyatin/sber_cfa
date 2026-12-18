@@ -1,0 +1,8 @@
+{
+  "case": "wide",
+  "rhat": 1.0076848397483633,
+  "ess_bulk": 1075.791982329867,
+  "ess_tail": 600.5517233175327,
+  "divergences": 0,
+  "passed": true
+}

@@ -1,0 +1,58 @@
+title,provider_id,family,tenor,index,type,last_date,last_pct,url
+OIS RUB RUONIA 1W mid (МБ СПФИ OTC),93204,RUB-OIS-RUOQTE,1W,RUONIA,mid,2026-12-11,14,https://cbonds.ru/indexes/93204/
+OIS RUB RUONIA 2W mid (МБ СПФИ OTC),93206,RUB-OIS-RUOQTE,2W,RUONIA,mid,2026-12-11,14,https://cbonds.ru/indexes/93206/
+OIS RUB RUONIA 1M mid (МБ СПФИ OTC),93208,RUB-OIS-RUOQTE,1M,RUONIA,mid,2026-12-11,14,https://cbonds.ru/indexes/93208/
+OIS RUB RUONIA 2M mid (МБ СПФИ OTC),93210,RUB-OIS-RUOQTE,2M,RUONIA,mid,2026-12-11,14.05,https://cbonds.ru/indexes/93210/
+OIS RUB RUONIA 3M mid (МБ СПФИ OTC),93212,RUB-OIS-RUOQTE,3M,RUONIA,mid,2026-12-11,14.04,https://cbonds.ru/indexes/93212/
+OIS RUB RUONIA 6M mid (МБ СПФИ OTC),93214,RUB-OIS-RUOQTE,6M,RUONIA,mid,2026-12-11,14.24,https://cbonds.ru/indexes/93214/
+OIS RUB RUONIA 9M mid (МБ СПФИ OTC),93216,RUB-OIS-RUOQTE,9M,RUONIA,mid,2026-12-11,14.52,https://cbonds.ru/indexes/93216/
+OIS RUB RUONIA 1Y mid (МБ СПФИ OTC),93218,RUB-OIS-RUOQTE,1Y,RUONIA,mid,2026-12-11,14.8,https://cbonds.ru/indexes/93218/
+OIS RUB RUONIA 2Y mid (МБ СПФИ OTC),93220,RUB-OIS-RUOQTE,2Y,RUONIA,mid,2026-12-11,15.01,https://cbonds.ru/indexes/93220/
+OIS RUB RUONIA 3Y mid (МБ СПФИ OTC),93222,RUB-OIS-RUOQTE,3Y,RUONIA,mid,2026-12-11,15.3,https://cbonds.ru/indexes/93222/
+OIS RUB RUONIA 4Y mid (МБ СПФИ OTC),93224,RUB-OIS-RUOQTE,4Y,RUONIA,mid,2026-12-11,15.47,https://cbonds.ru/indexes/93224/
+OIS RUB RUONIA 5Y mid (МБ СПФИ OTC),93226,RUB-OIS-RUOQTE,5Y,RUONIA,mid,2026-12-11,15.72,https://cbonds.ru/indexes/93226/
+OIS RUB RUONIA 6Y mid (МБ СПФИ OTC),93228,RUB-OIS-RUOQTE,6Y,RUONIA,mid,2026-12-11,15.88,https://cbonds.ru/indexes/93228/
+OIS RUB RUONIA 7Y mid (МБ СПФИ OTC),93230,RUB-OIS-RUOQTE,7Y,RUONIA,mid,2026-12-11,16.02,https://cbonds.ru/indexes/93230/
+OIS RUB RUONIA 8Y mid (МБ СПФИ OTC),94640,RUB-OIS-RUOQTE,8Y,RUONIA,mid,2026-12-11,16.12,https://cbonds.ru/indexes/94640/
+OIS RUB RUONIA 9Y mid (МБ СПФИ OTC),94642,RUB-OIS-RUOQTE,9Y,RUONIA,mid,2026-12-11,16.19,https://cbonds.ru/indexes/94642/
+OIS RUB RUONIA 10Y mid (МБ СПФИ OTC),98472,RUB-OIS-RUOQTE,10Y,RUONIA,mid,2026-12-11,16.24,https://cbonds.ru/indexes/98472/
+IRS RUB vs RUB KEYRATE 6M mid (МБ СПФИ OTC),100120,RUB-IRS-KEYQTE,6M,KEYRATE,mid,2026-12-11,14.15,https://cbonds.ru/indexes/100120/
+IRS RUB vs RUB KEYRATE 3M mid (МБ СПФИ OTC),160111,RUB-IRS-KEYQTE,3M,KEYRATE,mid,2026-12-11,13.93,https://cbonds.ru/indexes/160111/
+IRS RUB vs RUB KEYRATE 9M mid (МБ СПФИ OTC),163353,RUB-IRS-KEYQTE,9M,KEYRATE,mid,2026-12-11,14.42,https://cbonds.ru/indexes/163353/
+IRS RUB vs RUB KEYRATE 1Y mid (МБ СПФИ OTC),93232,RUB-IRS-KEYQTE,1Y,KEYRATE,mid,2026-12-11,14.71,https://cbonds.ru/indexes/93232/
+IRS RUB vs RUB KEYRATE 2Y mid (МБ СПФИ OTC),93234,RUB-IRS-KEYQTE,2Y,KEYRATE,mid,2026-12-11,14.94,https://cbonds.ru/indexes/93234/
+IRS RUB vs RUB KEYRATE 3Y mid (МБ СПФИ OTC),93236,RUB-IRS-KEYQTE,3Y,KEYRATE,mid,2026-12-11,15.2,https://cbonds.ru/indexes/93236/
+IRS RUB vs RUB KEYRATE 4Y mid (МБ СПФИ OTC),93238,RUB-IRS-KEYQTE,4Y,KEYRATE,mid,2026-12-11,15.36,https://cbonds.ru/indexes/93238/
+IRS RUB vs RUB KEYRATE 5Y mid (МБ СПФИ OTC),93240,RUB-IRS-KEYQTE,5Y,KEYRATE,mid,2026-12-11,15.62,https://cbonds.ru/indexes/93240/
+IRS RUB vs RUB KEYRATE 6Y mid (МБ СПФИ OTC),93242,RUB-IRS-KEYQTE,6Y,KEYRATE,mid,2026-12-11,15.75,https://cbonds.ru/indexes/93242/
+IRS RUB vs RUB KEYRATE 7Y mid (МБ СПФИ OTC),93244,RUB-IRS-KEYQTE,7Y,KEYRATE,mid,2026-12-11,15.89,https://cbonds.ru/indexes/93244/
+IRS RUB vs RUB KEYRATE 8Y mid (МБ СПФИ OTC),94636,RUB-IRS-KEYQTE,8Y,KEYRATE,mid,2026-12-11,15.99,https://cbonds.ru/indexes/94636/
+IRS RUB vs RUB KEYRATE 9Y mid (МБ СПФИ OTC),94638,RUB-IRS-KEYQTE,9Y,KEYRATE,mid,2026-12-11,16.06,https://cbonds.ru/indexes/94638/
+IRS RUB vs RUB KEYRATE 10Y mid (МБ СПФИ OTC),98470,RUB-IRS-KEYQTE,10Y,KEYRATE,mid,2026-12-11,16.11,https://cbonds.ru/indexes/98470/
+IRS RUSFAR 3M 3M (МБ СПФИ),198157,RUB-IRS-RUSF3M,3M,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198157/
+IRS RUSFAR 3M 6M (МБ СПФИ),198159,RUB-IRS-RUSF3M,6M,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198159/
+IRS RUSFAR 3M 1Y (МБ СПФИ),198163,RUB-IRS-RUSF3M,1Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198163/
+IRS RUSFAR 3M 2Y (МБ СПФИ),198165,RUB-IRS-RUSF3M,2Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198165/
+IRS RUSFAR 3M 3Y (МБ СПФИ),198167,RUB-IRS-RUSF3M,3Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198167/
+IRS RUSFAR 3M 4Y (МБ СПФИ),198169,RUB-IRS-RUSF3M,4Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198169/
+IRS RUSFAR 3M 5Y (МБ СПФИ),198171,RUB-IRS-RUSF3M,5Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198171/
+IRS RUSFAR 3M 6Y (МБ СПФИ),198173,RUB-IRS-RUSF3M,6Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198173/
+IRS RUSFAR 3M 7Y (МБ СПФИ),198175,RUB-IRS-RUSF3M,7Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198175/
+IRS RUSFAR 3M 8Y (МБ СПФИ),198177,RUB-IRS-RUSF3M,8Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198177/
+IRS RUSFAR 3M 9Y (МБ СПФИ),198179,RUB-IRS-RUSF3M,9Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198179/
+IRS RUSFAR 3M 10Y (МБ СПФИ),198181,RUB-IRS-RUSF3M,10Y,RUSFAR3M,external_value,2026-12-11,,https://cbonds.ru/indexes/198181/
+ROISfix 1W,3967,ROISfix,1W,RUONIA,fixing,2026-12-14,14.01,https://cbonds.ru/indexes/3967/
+ROISfix 2W,3969,ROISfix,2W,RUONIA,fixing,2026-12-14,14.01,https://cbonds.ru/indexes/3969/
+ROISfix 1M,3971,ROISfix,1M,RUONIA,fixing,2026-12-14,14.02,https://cbonds.ru/indexes/3971/
+ROISfix 2M,3973,ROISfix,2M,RUONIA,fixing,2026-12-14,14.07,https://cbonds.ru/indexes/3973/
+ROISfix 3M,3975,ROISfix,3M,RUONIA,fixing,2026-12-14,14.09,https://cbonds.ru/indexes/3975/
+ROISfix 6M,3977,ROISfix,6M,RUONIA,fixing,2026-12-14,14.27,https://cbonds.ru/indexes/3977/
+ROISfix 1Y,72089,ROISfix,1Y,RUONIA,fixing,2026-12-14,14.81,https://cbonds.ru/indexes/72089/
+ROISfix 2Y,76297,ROISfix,2Y,RUONIA,fixing,2026-12-14,15.03,https://cbonds.ru/indexes/76297/
+OIS RUB RUONIA 1W mid,62923,OIS_OFFSHORE,1W,RUONIA,mid,2025-09-22,16.9,https://cbonds.ru/indexes/62923/
+OIS RUB RUONIA 1M mid,62927,OIS_OFFSHORE,1M,RUONIA,mid,2026-12-11,16.9,https://cbonds.ru/indexes/62927/
+OIS RUB RUONIA 2M mid,62929,OIS_OFFSHORE,2M,RUONIA,mid,2026-12-11,16.75,https://cbonds.ru/indexes/62929/
+OIS RUB RUONIA 3M mid,62931,OIS_OFFSHORE,3M,RUONIA,mid,2026-12-11,16.7,https://cbonds.ru/indexes/62931/
+OIS RUB RUONIA 6M mid,62933,OIS_OFFSHORE,6M,RUONIA,mid,2026-12-11,16.65,https://cbonds.ru/indexes/62933/
+OIS RUB RUONIA 9M mid,72835,OIS_OFFSHORE,9M,RUONIA,mid,2026-12-11,16.75,https://cbonds.ru/indexes/72835/
+OIS RUB RUONIA 1Y mid,62935,OIS_OFFSHORE,1Y,RUONIA,mid,2026-12-11,16.5,https://cbonds.ru/indexes/62935/

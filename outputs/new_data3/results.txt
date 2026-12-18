@@ -1,0 +1,71 @@
+Files, ZIPs, identical archived copies 30 12 14
+Input fingerprint 2d3e9d71f5c89d2fb9953431a6a876ec1419a20d80bbdfeed06639533577e154
+RUONIA matched, rate errors, publication day errors, added 1951 0 0 2
+calculation_status  unknown  Резервный  Стандартный
+status_xml
+-1.0                    479          0            0
+ 0.0                      0          0         1455
+ 1.0                      0         17            0
+RUSFAR1M_2026-12-01_2026-12-15 11 14.16
+RUSFAR_2026-12-01_2026-12-15 11 14.1
+new paired days 11
+policy missing / extra since 2019 [] []
+PU exact boundaries 84 changed 2
+survey rounds / dated 45 2
+forecasts / nonweekly / inside fact span / forecast before start 408 29 302 392
+mortgage matches, max rate bp, volume RUB, term months 107 1.7763568394002505e-13 0.0 0.0
+mortgage complete months to June 2022 60
+NFC matches, differences >0.5bp, median ex-subsidy minus all bp through June 2022 712 0 20.3590685
+mortgage with matched KBD (60, 1) differences
+operation_month           population  delta
+        2016-04 individual_residents     -2
+        2016-07 individual_residents  -7239
+        2016-08 individual_residents   7239
+volumes unique months {'individual_residents': 154, 'resident_legal_entities_and_sole_proprietors': 154} max currency residual mln 7239
+shares groups / missing / deviation >0.1pp 770 0 154
+                       min     max
+population
+household_all_loans  99.98  100.02
+household_deposits   99.98  100.02
+nfc_all_loans        99.98  100.01
+nfc_deposits         99.98  100.01
+nfc_sme_subset       10.30   45.05
+share types {'tenor_bucket': 4774, 'overlap_aggregate': 1848}
+ROISfix vs Cbonds matches, >0.5bp, max bp 14870 0 3.552713678800501e-13
+{'missing': 3941, 'overlap_difference_kept_nfa': 21, 'nfa_zero_used_cbr': 20, 'nfa_missing_used_cbr': 6}
+combined 984 missing 0
+(123, 8) [('households.deposit.31_90d', 'uncertain'), ('households.deposit.short_term', 'uncertain'), ('households.loan.31_90d', 'check_I2'), ('households.loan.short_all', 'check_I2'), ('nonfinancial_corporations.deposit.31_90d', 'uncertain'), ('nonfinancial_corporations.deposit.short_all', 'uncertain'), ('nonfinancial_corporations.loan.31_90d', 'uncertain'), ('nonfinancial_corporations.loan.short_all', 'uncertain')]
+                size  <lambda_0>
+h  method
+1  ardl          504      159.73
+   asymmetric    504      159.36
+   carry         504      175.14
+   common        504      170.46
+   differences   504      174.77
+3  ardl          488      244.47
+   asymmetric    488      244.77
+   carry         488      224.98
+   common        488      247.69
+   differences   488      225.82
+6  ardl          464      332.54
+   asymmetric    464      333.81
+   carry         464      319.23
+   common        464      337.67
+   differences   464      321.30
+12 ardl          416      429.19
+   asymmetric    416      431.32
+   carry         416      372.93
+   common        416      432.22
+   differences   416      376.26
+NFA 984 missing 0
+(123, 8) [('households.deposit.31_90d', 'uncertain'), ('households.deposit.short_term', 'uncertain'), ('households.loan.31_90d', 'check_I2'), ('households.loan.short_all', 'check_I2'), ('nonfinancial_corporations.deposit.31_90d', 'uncertain'), ('nonfinancial_corporations.deposit.short_all', 'uncertain'), ('nonfinancial_corporations.loan.31_90d', 'uncertain'), ('nonfinancial_corporations.loan.short_all', 'uncertain')]
+26238 alternative 16 June ACT/365 matches 94
+ACCINT differences >0.01 RUB 100 max date 2021-06-23
+OFZ_26238_TQOB_page0.json 100 100 100 0.0 1.36
+ACCINT differences >0.01 RUB 0 max date -
+OFZ_26243_TQOB_page0.json 100 99 99 0.0 0.0
+             discount     repodiscount
+                  min max          min max
+assetid1
+SU26238RMFS4       12  14            9   9
+SU26243RMFS4       11  13            8   8

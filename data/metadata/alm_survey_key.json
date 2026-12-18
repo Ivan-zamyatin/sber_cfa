@@ -1,0 +1,11 @@
+{
+  "source": "https://www.cbr.ru/Content/Document/File/144490/full.xlsx",
+  "sheet": "3",
+  "retrieved": "2026-12-17",
+  "original_sha256": "2a4e017e07b2c2a1814a812ea3ee74bb50ffb7cc98a6695271bdc5003d16f09a",
+  "units": "annual percent, annual calendar mean key rate",
+  "availability": "assumed first day of next month, not actual historical timestamp",
+  "revisions": "current historical workbook may contain revisions",
+  "rows": 316,
+  "sha256": "9a297497cb74a8fe7ec724ac0a456488fe6ed01ddc1c70dd527bc33a66cbc0ce"
+}

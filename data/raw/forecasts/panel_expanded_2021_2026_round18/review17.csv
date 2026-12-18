@@ -1,0 +1,14 @@
+﻿meeting,cutoff_msk,publication_msk,organization,rate_pct,status,note,url
+2021-12-17,2021-12-10 13:30,2021-12-08 23:32,Локо-Инвест / Дмитрий Полевой,8.50,scenario,"Возможный шаг +100 б.п. от 7,5%.",https://www.finam.ru/publications/item/investoram-rekomenduetsya-izbegat-bumag-s-fiksirovannym-kuponom-20211208-143247/
+2022-02-11,2022-02-04 13:30,,,,gap,Не найден точечный прогноз к 04.02.,
+2022-04-29,2022-04-22 13:30,2022-04-21,ЦентроКредит / Суворов,,direction,"Только направление, время из адреса не использовать.",https://www.finam.ru/publications/item/potrebitelskaya-model-v-rf-smestilas-v-storonu-sberegatelnoiy-cb-snizit-stavku-20220421-102000/
+2022-04-29,2022-04-22 13:30,2022-04-22 18:00,Sberbank CIB / Рапохин,15,late,После 13:30.,https://www.finam.ru/publications/item/cb-mozhet-dovesti-stavku-do-10-k-iyulyu-sentyabryu-20220422-175500/
+2022-06-10,2022-06-03 13:30,2022-05-25 12:00,Sberbank CIB / Рапохин,,superseded,До внеочередного решения.,https://www.finam.ru/publications/item/k-iyulyu-klyuchevaya-stavka-cb-rf-opustitsya-do-10-20220525-120000/
+2022-06-10,2022-06-03 13:30,2022-05-26 12:00,Sberbank CIB / Рапохин,10,bank,"После внеочередного решения, 9% лишь при усилении дефляции.",https://www.finam.ru/publications/item/v-iyune-stavka-cb-rf-mozhet-snizitsya-do-10-a-koncu-goda-opustitsya-do-8-20220526-115000/
+2022-06-10,2022-06-03 13:30,2022-06-03 14:30,,,late,Поздно и рыночные ожидания.,https://www.finam.ru/publications/item/snizhenie-stavki-cb-rf-do-10-uzh-zalozheno-v-rynochnye-ozhidaniya-20220603-143000/
+2023-10-27,2023-10-20 13:30,2023-10-19 11:00,ИФК Солид / Донецкий,14,nonbank,Прямой прогноз.,https://www.finam.ru/publications/item/tsb-rf-v-sleduyushchuyu-pyatnitsu-podnimet-klyuchevuyu-stavku-do-14-20231019-1100/
+2023-10-27,2023-10-20 13:30,2023-10-20 09:55,ПСБ,,consensus,"Приведён консенсус, нет собственного числа.",https://www.finam.ru/publications/item/chto-podderzhit-ofz-na-sleduyushchey-nedele-20231020-0955/
+2025-07-25,2025-07-18 13:30,2025-07-11 20:28,Астра Управление Активами / Полевой,18,scenario,Оценка возможного шага.,https://www.finam.ru/publications/item/dinamika-inflyatsii-govorit-o-vozmozhnosti-snizheniya-stavki-tsb-v-iyule-s-20-do-18-20250711-2021/
+2025-07-25,2025-07-18 13:30,2025-07-18 13:24,Ольга Беленькая,,range,Несколько вариантов.,https://www.finam.ru/publications/item/ekonomicheskie-dannye-pozvolyayut-tsb-uverennee-snizhat-klyuchevuyu-stavku-20250718-1315/
+2026-02-13,2026-02-06 13:30,2026-01-29 12:00,Freedom Finance Global / Чернов,16,nonbank,Прямой прогноз.,https://www.finam.ru/publications/item/inflyatsiya-v-kontse-yanvarya-ostaetsya-povyshennoy-20260129-1200/
+2026-02-13,2026-02-06 13:30,2026-02-06 14:15,,16,late,Позже порога на 45 минут.,https://www.finam.ru/publications/item/13-fevralya-bank-rossii-zaymet-vyzhidatelnuyu-pozitsiyu-i-sokhranit-stavku-na-urovne-16-20260206-1415/

@@ -1,0 +1,286 @@
+{
+  "fixed_ria_5_True": {
+    "changes": 2,
+    "status": "missing_drains",
+    "statistics": [
+      {
+        "date": "2021-12-01",
+        "group": "L",
+        "n": 5,
+        "missing_L": 0,
+        "balanced": true,
+        "share": 0.4528326795102883,
+        "net_to_gross": 0.0002181825352027833,
+        "hhi": 0.6677384178216064
+      },
+      {
+        "date": "2021-12-01",
+        "group": "S",
+        "n": 323,
+        "missing_L": 0,
+        "balanced": true,
+        "share": 0.0375903332022247,
+        "net_to_gross": 0.002190121312655618,
+        "hhi": 0.2603593796898519
+      },
+      {
+        "date": "2022-01-01",
+        "group": "L",
+        "n": 5,
+        "missing_L": 0,
+        "balanced": true,
+        "share": 0.4180396380018857,
+        "net_to_gross": 0.00028321202961673184,
+        "hhi": 0.8098527018946673
+      },
+      {
+        "date": "2022-01-01",
+        "group": "S",
+        "n": 323,
+        "missing_L": 0,
+        "balanced": true,
+        "share": 0.023830136187584342,
+        "net_to_gross": 0.0047385469557221305,
+        "hhi": 0.06404376494248341
+      },
+      {
+        "date": "2022-02-01",
+        "group": "L",
+        "n": 5,
+        "missing_L": 0,
+        "balanced": true,
+        "share": 0.37928960297180736,
+        "net_to_gross": -0.0002333780487375629,
+        "hhi": 0.6835687569354499
+      },
+      {
+        "date": "2022-02-01",
+        "group": "S",
+        "n": 323,
+        "missing_L": 0,
+        "balanced": true,
+        "share": 0.05871344445170525,
+        "net_to_gross": 0.0053079699345295215,
+        "hhi": 0.38750224570448205
+      }
+    ]
+  },
+  "fixed_ria_5_False": {
+    "changes": 2,
+    "status": "missing_drains",
+    "statistics": [
+      {
+        "date": "2021-12-01",
+        "group": "L",
+        "n": 5,
+        "missing_L": 0,
+        "balanced": false,
+        "share": 0.4528326795102883,
+        "net_to_gross": 0.0002181825352027833,
+        "hhi": 0.6677384178216064
+      },
+      {
+        "date": "2021-12-01",
+        "group": "S",
+        "n": 325,
+        "missing_L": 0,
+        "balanced": false,
+        "share": 0.03759222466472881,
+        "net_to_gross": 0.0025822532977083992,
+        "hhi": 0.2603321596976402
+      },
+      {
+        "date": "2022-01-01",
+        "group": "L",
+        "n": 5,
+        "missing_L": 0,
+        "balanced": false,
+        "share": 0.4180396380018857,
+        "net_to_gross": 0.00028321202961673184,
+        "hhi": 0.8098527018946673
+      },
+      {
+        "date": "2022-01-01",
+        "group": "S",
+        "n": 325,
+        "missing_L": 0,
+        "balanced": false,
+        "share": 0.023830136187584342,
+        "net_to_gross": 0.0047614567149430066,
+        "hhi": 0.06404376494248341
+      },
+      {
+        "date": "2022-02-01",
+        "group": "L",
+        "n": 5,
+        "missing_L": 0,
+        "balanced": false,
+        "share": 0.37928960297180736,
+        "net_to_gross": -0.0002333780487375629,
+        "hhi": 0.6835687569354499
+      },
+      {
+        "date": "2022-02-01",
+        "group": "S",
+        "n": 323,
+        "missing_L": 0,
+        "balanced": false,
+        "share": 0.05871344445170525,
+        "net_to_gross": 0.0053079699345295215,
+        "hhi": 0.38750224570448205
+      }
+    ]
+  },
+  "fixed_ria_10_True": {
+    "changes": 2,
+    "status": "missing_drains",
+    "statistics": [
+      {
+        "date": "2021-12-01",
+        "group": "L",
+        "n": 9,
+        "missing_L": 1,
+        "balanced": true,
+        "share": 0.3930061788919488,
+        "net_to_gross": 0.00010913409488006378,
+        "hhi": 0.6232995521171054
+      },
+      {
+        "date": "2021-12-01",
+        "group": "S",
+        "n": 319,
+        "missing_L": 1,
+        "balanced": true,
+        "share": 0.02218112221889353,
+        "net_to_gross": 0.004290227979353811,
+        "hhi": 0.08267698169137819
+      },
+      {
+        "date": "2022-01-01",
+        "group": "L",
+        "n": 9,
+        "missing_L": 1,
+        "balanced": true,
+        "share": 0.36018583128988274,
+        "net_to_gross": -4.4022127489590993e-05,
+        "hhi": 0.7951752060608585
+      },
+      {
+        "date": "2022-01-01",
+        "group": "S",
+        "n": 319,
+        "missing_L": 1,
+        "balanced": true,
+        "share": 0.024267232537302594,
+        "net_to_gross": 0.010578940250381526,
+        "hhi": 0.07814865367934838
+      },
+      {
+        "date": "2022-02-01",
+        "group": "L",
+        "n": 9,
+        "missing_L": 1,
+        "balanced": true,
+        "share": 0.34693368384464507,
+        "net_to_gross": -0.00041834597659442955,
+        "hhi": 0.6058747750938284
+      },
+      {
+        "date": "2022-02-01",
+        "group": "S",
+        "n": 319,
+        "missing_L": 1,
+        "balanced": true,
+        "share": 0.027346564173418925,
+        "net_to_gross": 0.010313464399226356,
+        "hhi": 0.06627738571016112
+      }
+    ]
+  },
+  "fixed_ria_10_False": {
+    "changes": 2,
+    "status": "missing_drains",
+    "statistics": [
+      {
+        "date": "2021-12-01",
+        "group": "L",
+        "n": 9,
+        "missing_L": 1,
+        "balanced": false,
+        "share": 0.3930061788919488,
+        "net_to_gross": 0.00010913409488006378,
+        "hhi": 0.6232995521171054
+      },
+      {
+        "date": "2021-12-01",
+        "group": "S",
+        "n": 321,
+        "missing_L": 1,
+        "balanced": false,
+        "share": 0.02218368455095702,
+        "net_to_gross": 0.004870154439636073,
+        "hhi": 0.08265746429464511
+      },
+      {
+        "date": "2022-01-01",
+        "group": "L",
+        "n": 9,
+        "missing_L": 1,
+        "balanced": false,
+        "share": 0.36018583128988274,
+        "net_to_gross": -4.4022127489590993e-05,
+        "hhi": 0.7951752060608585
+      },
+      {
+        "date": "2022-01-01",
+        "group": "S",
+        "n": 321,
+        "missing_L": 1,
+        "balanced": false,
+        "share": 0.024267232537302594,
+        "net_to_gross": 0.010606955772966619,
+        "hhi": 0.07814865367934838
+      },
+      {
+        "date": "2022-02-01",
+        "group": "L",
+        "n": 9,
+        "missing_L": 1,
+        "balanced": false,
+        "share": 0.34693368384464507,
+        "net_to_gross": -0.00041834597659442955,
+        "hhi": 0.6058747750938284
+      },
+      {
+        "date": "2022-02-01",
+        "group": "S",
+        "n": 319,
+        "missing_L": 1,
+        "balanced": false,
+        "share": 0.027346564173418925,
+        "net_to_gross": 0.010313464399226356,
+        "hhi": 0.06627738571016112
+      }
+    ]
+  },
+  "dynamic_806_5_True": {
+    "changes": 0,
+    "status": "missing_drains",
+    "statistics": []
+  },
+  "dynamic_806_5_False": {
+    "changes": 0,
+    "status": "missing_drains",
+    "statistics": []
+  },
+  "dynamic_806_10_True": {
+    "changes": 0,
+    "status": "missing_drains",
+    "statistics": []
+  },
+  "dynamic_806_10_False": {
+    "changes": 0,
+    "status": "missing_drains",
+    "statistics": []
+  }
+}

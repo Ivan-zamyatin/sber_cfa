@@ -1,0 +1,17 @@
+case,axis,left,right,left_first,tie,right_first,fraction_used,lo,median,hi
+base,client,households.deposit.1_3y,nonfinancial_corporations.deposit.1_3y,0.001,0.2235,0.7755,1.0,0.0,1.0,2.0
+base,client,households.loan.1_3y,nonfinancial_corporations.loan.1_3y,0.07001750437609403,0.05576394098524631,0.8742185546386597,0.99975,-1.0,4.0,11.0
+base,term,nonfinancial_corporations.deposit.91_180d,nonfinancial_corporations.deposit.1_3y,0.2335,0.74625,0.02025,1.0,-1.0,0.0,0.0
+base,term,nonfinancial_corporations.loan.91_180d,nonfinancial_corporations.loan.1_3y,0.9777332999749813,0.01426069552164123,0.008006004503377533,0.99925,-3.0,-2.0,-1.0
+wide,client,households.deposit.1_3y,nonfinancial_corporations.deposit.1_3y,0.0005006257822277847,0.19173967459324157,0.8077596996245306,0.99875,0.0,1.0,2.0
+wide,client,households.loan.1_3y,nonfinancial_corporations.loan.1_3y,0.10207175341081354,0.04143506821627085,0.8564931783729156,0.9895,-1.0,5.0,22.0
+wide,term,nonfinancial_corporations.deposit.91_180d,nonfinancial_corporations.deposit.1_3y,0.19724310776942355,0.7541353383458647,0.04862155388471178,0.9975,-1.0,0.0,0.0
+wide,term,nonfinancial_corporations.loan.91_180d,nonfinancial_corporations.loan.1_3y,0.9567307692307693,0.011892712550607287,0.03137651821862348,0.988,-3.0,-2.0,-1.0
+low_beta,client,households.deposit.1_3y,nonfinancial_corporations.deposit.1_3y,0.001,0.2145,0.7845,1.0,0.0,1.0,2.0
+low_beta,client,households.loan.1_3y,nonfinancial_corporations.loan.1_3y,0.08606454841130848,0.05128846634976232,0.8626469852389292,0.99925,-1.0,4.0,12.0
+low_beta,term,nonfinancial_corporations.deposit.91_180d,nonfinancial_corporations.deposit.1_3y,0.22086043021510757,0.7503751875937968,0.028764382191095547,0.9995,-1.0,0.0,0.0
+low_beta,term,nonfinancial_corporations.loan.91_180d,nonfinancial_corporations.loan.1_3y,0.9789894947473737,0.012256128064032016,0.008754377188594297,0.9995,-3.0,-2.0,-1.0
+overshoot,client,households.deposit.1_3y,nonfinancial_corporations.deposit.1_3y,0.00025,0.21875,0.781,1.0,0.0,1.0,2.0
+overshoot,client,households.loan.1_3y,nonfinancial_corporations.loan.1_3y,0.062,0.05575,0.88225,1.0,-1.0,4.0,11.0
+overshoot,term,nonfinancial_corporations.deposit.91_180d,nonfinancial_corporations.deposit.1_3y,0.22925,0.75225,0.0185,1.0,-1.0,0.0,0.0
+overshoot,term,nonfinancial_corporations.loan.91_180d,nonfinancial_corporations.loan.1_3y,0.980995248812203,0.014753688422105527,0.0042510627656914225,0.99975,-3.0,-2.0,-1.0

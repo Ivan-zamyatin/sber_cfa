@@ -1,0 +1,52 @@
+version: 1.0-rc1
+timezone: Europe/Moscow
+holdout: 0.20
+decision_hour: 13
+decision_days: 7
+keys:
+  bank_assets: [method, regnum, report_date, period_label, bank_name]
+  bank_groups: [group_method, month_start, regnum]
+  bank_panel: [value_date, bank_id]
+  collateral: [instrument_id, series_id, value_date]
+  collateral_stress: [instrument_id, value_date, funding_rub, clean_shock, haircut_assumption]
+  gov_zero: [date, tenor_years]
+  liquidity: [value_date]
+  liquidity_factors: [value_date]
+  overnight: [trade_date]
+  policy: [event_id]
+  products: [month, series_id]
+  repo_backtest: [strategy, leg_no]
+  reserve_periods: [pu_id]
+  swaps: [provider_id, value_date]
+short_rate:
+  seed: 42
+  draws: 512
+  bootstrap: 500
+  min_decisions: 20
+  min_periods: 24
+  limits: [.inf, 0.02, 0.005, 0.0]
+  weights: [[0.5, 1.0, 0.2], [0.75, 1.0, 0.2], [0.5, 0.5, 0.2], [0.5, 1.0, 0.5]]
+  sigma_bounds: [0.001, 2.0]
+paths:
+  seed: 20261213
+  initial: 2048
+  max_paths: 65536
+  tolerance_bp: 0.5
+  as_of: '2024-12-13'
+  end: '2025-03-12'
+  maturities: ['2024-12-16', '2024-12-20', '2025-01-13', '2025-02-13', '2025-03-12']
+  lambda_k_scenario: -0.10
+  lambda_z: 0.0
+  forward_limit: 0.005
+  template: '93208'
+joint:
+  seed: 20261215
+  train_until: '2024-12-11'
+  paths: 512
+  check_paths: 2048
+  starts: 5
+  bootstrap: 200
+  scales_bp: [10, 5, 25]
+  rank_tol: 0.000001
+  template: '93208'
+  hw_noise_bp: 2

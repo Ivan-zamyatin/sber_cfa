@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="675" viewBox="0 0 980 675"><rect width="100%" height="100%" fill="#fafbfc"/><g font-family="Arial,sans-serif">
+<text x="46" y="45" text-anchor="start" font-size="25" fill="#182c45">ECHO   /   Сценарная срочная премия</text>
+<text x="46" y="76" text-anchor="start" font-size="16" fill="#182c45">Срез 2024-12-13    ·    Лимит 0.005 УОР    ·    λk = -0.1    ·    λz = 0.0</text>
+<text x="46" y="121" text-anchor="start" font-size="18" fill="#182c45">Вклад в премию, б.п.</text>
+<text x="350" y="121" text-anchor="start" font-size="16" fill="#425ab3">Сдвиг меры</text>
+<text x="552" y="121" text-anchor="start" font-size="16" fill="#b84018">Выпуклость</text>
+<text x="770" y="121" text-anchor="start" font-size="16" fill="#04756b">Итого</text>
+<path d="M46 168L935 168" stroke="#dce2e7" stroke-width="1"/>
+<text x="48" y="157" text-anchor="start" font-size="16" fill="#182c45">16.12.2024</text>
+<text x="350" y="157" text-anchor="start" font-size="16" fill="#425ab3">0,00</text>
+<text x="552" y="157" text-anchor="start" font-size="16" fill="#b84018">0,00</text>
+<text x="770" y="157" text-anchor="start" font-size="16" fill="#04756b">0,00</text>
+<path d="M268 151L268.0 151" stroke="#04756b" stroke-width="6"/>
+<path d="M46 207L935 207" stroke="#dce2e7" stroke-width="1"/>
+<text x="48" y="196" text-anchor="start" font-size="16" fill="#182c45">20.12.2024</text>
+<text x="350" y="196" text-anchor="start" font-size="16" fill="#425ab3">0,00</text>
+<text x="552" y="196" text-anchor="start" font-size="16" fill="#b84018">0,00</text>
+<text x="770" y="196" text-anchor="start" font-size="16" fill="#04756b">0,00</text>
+<path d="M268 190L267.99993157056855 190" stroke="#04756b" stroke-width="6"/>
+<path d="M46 246L935 246" stroke="#dce2e7" stroke-width="1"/>
+<text x="48" y="235" text-anchor="start" font-size="16" fill="#182c45">13.01.2025</text>
+<text x="350" y="235" text-anchor="start" font-size="16" fill="#425ab3">5,90</text>
+<text x="552" y="235" text-anchor="start" font-size="16" fill="#b84018">-0,02</text>
+<text x="770" y="235" text-anchor="start" font-size="16" fill="#04756b">5,89</text>
+<path d="M268 229L300.5910682286635 229" stroke="#04756b" stroke-width="6"/>
+<path d="M46 285L935 285" stroke="#dce2e7" stroke-width="1"/>
+<text x="48" y="274" text-anchor="start" font-size="16" fill="#182c45">13.02.2025</text>
+<text x="350" y="274" text-anchor="start" font-size="16" fill="#425ab3">7,32</text>
+<text x="552" y="274" text-anchor="start" font-size="16" fill="#b84018">-0,05</text>
+<text x="770" y="274" text-anchor="start" font-size="16" fill="#04756b">7,28</text>
+<path d="M268 268L308.2972117165596 268" stroke="#04756b" stroke-width="6"/>
+<path d="M46 324L935 324" stroke="#dce2e7" stroke-width="1"/>
+<text x="48" y="313" text-anchor="start" font-size="16" fill="#182c45">12.03.2025</text>
+<text x="350" y="313" text-anchor="start" font-size="16" fill="#425ab3">10,01</text>
+<text x="552" y="313" text-anchor="start" font-size="16" fill="#b84018">-0,08</text>
+<text x="770" y="313" text-anchor="start" font-size="16" fill="#04756b">9,93</text>
+<path d="M268 307L323.0 307" stroke="#04756b" stroke-width="6"/>
+<text x="46" y="378" text-anchor="start" font-size="18" fill="#182c45">Максимальная стандартная ошибка par-ставок, б.п.</text>
+<path d="M85 530.0035437221841L905 530.0035437221841" stroke="#b84018" stroke-width="1.5"/>
+<text x="205" y="520.0035437221841" text-anchor="end" font-size="13" fill="#b84018">Порог 0,50</text>
+<path d="M85 566L905 566" stroke="#dce2e7" stroke-width="1"/>
+<circle cx="116.0" cy="431.0" r="5" fill="#425ab3"/>
+<text x="116.0" y="592" text-anchor="middle" font-size="14" fill="#182c45">2 048</text>
+<text x="116.0" y="417.0" text-anchor="middle" font-size="14" fill="#425ab3">1,88</text>
+<path d="M116.0 431.0L303.5 470.57662746901104" stroke="#425ab3" stroke-width="2"/>
+<circle cx="303.5" cy="470.57662746901104" r="5" fill="#425ab3"/>
+<text x="303.5" y="592" text-anchor="middle" font-size="14" fill="#182c45">4 096</text>
+<text x="303.5" y="456.57662746901104" text-anchor="middle" font-size="14" fill="#425ab3">1,33</text>
+<path d="M303.5 470.57662746901104L491.0 498.10027203868106" stroke="#425ab3" stroke-width="2"/>
+<circle cx="491.0" cy="498.10027203868106" r="5" fill="#425ab3"/>
+<text x="491.0" y="592" text-anchor="middle" font-size="14" fill="#182c45">8 192</text>
+<text x="491.0" y="484.10027203868106" text-anchor="middle" font-size="14" fill="#425ab3">0,94</text>
+<path d="M491.0 498.10027203868106L678.5 518.1171503587918" stroke="#425ab3" stroke-width="2"/>
+<circle cx="678.5" cy="518.1171503587918" r="5" fill="#425ab3"/>
+<text x="678.5" y="592" text-anchor="middle" font-size="14" fill="#182c45">16 384</text>
+<text x="678.5" y="504.11715035879183" text-anchor="middle" font-size="14" fill="#425ab3">0,67</text>
+<path d="M678.5 518.1171503587918L866.0 532.1928031304924" stroke="#425ab3" stroke-width="2"/>
+<circle cx="866.0" cy="532.1928031304924" r="5" fill="#425ab3"/>
+<text x="866.0" y="592" text-anchor="middle" font-size="14" fill="#182c45">32 768</text>
+<text x="866.0" y="518.1928031304924" text-anchor="middle" font-size="14" fill="#425ab3">0,47</text>
+<text x="46" y="634" text-anchor="start" font-size="14" fill="#182c45">По горизонтали — число траекторий на сценарий. Проверяются все сроки и модельный своп с лагом.</text>
+</g></svg>

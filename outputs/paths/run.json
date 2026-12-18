@@ -1,0 +1,87 @@
+{
+  "state": {
+    "as_of": "2024-12-13",
+    "k_active": 0.21,
+    "k_announced": 0.21,
+    "effective_date": null,
+    "z": -0.014031442277455897,
+    "pu_id": "PU-2024-12-11",
+    "corridor": [
+      0.2,
+      0.22
+    ],
+    "calendar_version": "observed_RUONIA_grid_rc1"
+  },
+  "cutoff": "2024-12-13 13:00:00+03:00",
+  "refit": "2024-12-11 13:00:00+03:00",
+  "pressure_n": 1458,
+  "policy_n": 46,
+  "decisions": [
+    {
+      "release": "2024-12-20",
+      "effective": "2024-12-23",
+      "after_fixing": true
+    },
+    {
+      "release": "2025-02-14",
+      "effective": "2025-02-17",
+      "after_fixing": true
+    }
+  ],
+  "calibration_n": 1457,
+  "policy_rho": 0.999,
+  "policy_c": 0.0012326630434782613,
+  "policy_var": 7.666947646798199e-05,
+  "pressure_rho": 0.999,
+  "pressure_sd": 0.13572208749818762,
+  "pressure_beta": [
+    -0.047272870359730525,
+    0.046395560052131864,
+    -0.623227215087183,
+    0.014724455440321332,
+    0.031144515919787064
+  ],
+  "segment_sigma": 2.0,
+  "segment_boundary": true,
+  "alpha": -0.0010816352017336028,
+  "beta_A": 0.04197357068997033,
+  "limited_refit": {
+    "sigma": 2.0,
+    "alpha": -0.0010724024469811785,
+    "beta_A": 0.043636497687207426,
+    "boundary": true
+  },
+  "initial_regime": {
+    "pi": 0.5,
+    "omega": 1.0,
+    "w": 0.2
+  },
+  "template_start": "2024-12-16",
+  "template_end": "2025-01-16",
+  "template_pay": "2025-01-17",
+  "n_intervals": 55,
+  "mode": "retrospective_opening_proxy",
+  "config": {
+    "seed": 20261213,
+    "initial": 2048,
+    "max_paths": 65536,
+    "tolerance_bp": 0.5,
+    "as_of": "2024-12-13",
+    "end": "2025-03-12",
+    "maturities": [
+      "2024-12-16",
+      "2024-12-20",
+      "2025-01-13",
+      "2025-02-13",
+      "2025-03-12"
+    ],
+    "lambda_k_scenario": -0.1,
+    "lambda_z": 0.0,
+    "forward_limit": 0.005,
+    "template": "93208"
+  },
+  "status": "converged",
+  "n_paths": 32768,
+  "data_version": "1.0-rc1",
+  "seed": 20261213
+}

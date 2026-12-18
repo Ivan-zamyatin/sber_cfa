@@ -1,0 +1,16 @@
+﻿parameter,value,unit,status
+funding_principal,1000000000,RUB,user case
+funding_term,30,calendar days,user case
+valuation_datetime,,Europe/Moscow,choose
+funding_start_date,,date,choose
+bank_spread_bps,,bp per annum,bank data or explicit scenario
+fixed_offer_pct,,percent per annum,optional quote; otherwise only threshold
+repo_plan,REPO_0,,suggested scenario; confirm
+broker_other_fees,,RUB or explicit formula,unknown; do not silently set zero
+interest_day_count,,ACT/365 or ACT/ACT etc,confirm contract
+ofz_quantity_each,,units per ISIN,choose hypothetical or actual portfolio
+haircut_each,,percent per ISIN,confirm relevant regime or scenario
+stress_price_drop,,percent,choose scenario
+stress_haircut_increase,,percentage points,choose scenario
+scenario_probabilities,,sum to 1,optional; only for expected cost
+fixed_fee_allocation,,incremental or allocated,choose

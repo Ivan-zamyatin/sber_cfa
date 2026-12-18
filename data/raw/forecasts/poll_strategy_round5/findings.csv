@@ -1,0 +1,5 @@
+﻿meeting_date,publication_date,source,rate_pct,status,url,note
+2021-12-17,2021-12-08,Novostroy.su,8.5,early_consensus_not_median,https://www.novostroy.su/news/edition/vecherniy-novostroysu-dostupnoe-zhile-uzhe-nevozmozhno-v-rossii-politika-tsb-i-krizis-pugayut-developerov-iz-za-kad-2-mogut-snesti-zhilye-doma/,"Аналитики ожидают 8,5%; источник не уточняет выборку, распределение или медиану."
+2023-09-15,2023-09-11,"Деловой Петербург, Наталья Орлова Альфа-Банк",12.5,individual_after_t7,https://www.dp.ru/a/2023/09/11/arsenal-polumer-padenie-kursa,"Повышение на 50 б.п. с 12% до 12,5%; публикация после t−7."
+2023-09-15,2023-09-15,Ведомости,12,post_decision_recap,https://www.vedomosti.ru/economics/articles/2023/09/15/995397-bank-rossii-povisil-klyuchevuyu-stavku,10 из 19 прогнозировали 12%; медиана 12%; исходная дорелизная публикация еще не проверена.
+2024-04-26,,Известия через Audit-it,16,publication_date_unverified,https://www.audit-it.ru/news/finance/1100995.html,Все 20 участников ожидали 16%; дата доступной перепечатки не подтверждена; применимость t−7 и доступность до релиза не доказаны.

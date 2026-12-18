@@ -1,0 +1,16 @@
+﻿meeting,bank,url,cutoff_utc,closest_timestamp_or_error,snapshot
+2019-10-25,Morgan Stanley,https://news.rambler.ru/other/43017506-morgan-stanley-ozhidaet-snizheniya-protsentnoy-stavki-tsb-rf-na-0-5/,20191018103000,no_snapshot,
+2019-10-25,Nordea,https://corporate.nordea.com/article/54108/cbr-preview-decisive-easing,20191018103000,no_snapshot,
+2019-10-25,Scotiabank,https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20191018.pdf,20191018103000,20240626162025,http://web.archive.org/web/20240626162025/https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20191018.pdf
+2019-10-25,Сбербанк,https://www.rbc.ru/economics/18/10/2019/5da957a69a7947750b9ab6f4,20191018103000,20191019060259,http://web.archive.org/web/20191019060259/https://www.rbc.ru/economics/18/10/2019/5da957a69a7947750b9ab6f4
+2019-12-13,ING,https://think.ing.com/articles/key-events-in-emea-and-latam-051219/,20191206103000,no_snapshot,
+2019-12-13,Nordea,https://corporate.nordea.com/article/54922/cbr-preview-easing-getting-out-of-steam,20191206103000,no_snapshot,
+2019-12-13,Scotiabank,https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20191206.pdf,20191206103000,20191211212705,http://web.archive.org/web/20191211212705/https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20191206.pdf
+2019-12-13,Росбанк,https://api.rosbank.ru/doc/econom_061219_eng.pdf/d,20191206103000,20220216125123,http://web.archive.org/web/20220216125123/https://api.rosbank.ru/doc/econom_061219_eng.pdf/d
+2020-04-24,ING,https://think.ing.com/snaps/bank-of-russia-rate-cut-inevitable/,20200417103000,no_snapshot,
+2020-04-24,Nordea,https://corporate.nordea.com/article/56974/cbr-preview-time-to-join-the-global-monetary-easing,20200417103000,no_snapshot,
+2020-04-24,Scotiabank,https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20200417.pdf,20200417103000,no_snapshot,
+2020-04-24,Газпромбанк,https://www.vedomosti.ru/economics/articles/2020/04/17/828322-kakim-mozhet-bit-snizhenie,20200417103000,20200418084321,http://web.archive.org/web/20200418084321/https://www.vedomosti.ru/economics/articles/2020/04/17/828322-kakim-mozhet-bit-snizhenie
+2020-04-24,Сбербанк,https://mfd.ru/news/view/?id=2355948,20200417103000,no_snapshot,
+2020-06-19,ING,https://think.ing.com/articles/key-events-in-emea-and-latam-this-week-110620/,20200612103000,20230327094151,http://web.archive.org/web/20230327094151/https://think.ing.com/articles/key-events-in-emea-and-latam-this-week-110620/
+2020-06-19,Scotiabank,https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20200612.pdf,20200612103000,20200725164808,http://web.archive.org/web/20200725164808/https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20200612.pdf

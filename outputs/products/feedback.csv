@@ -1,0 +1,2 @@
+series,end,rhat,ess_bulk,ess_tail,divergences,passed,loading_lo,loading,loading_hi,unstable
+nonfinancial_corporations.deposit.181d_1y,2021-12-01,1.002453152262804,1808.1911565054916,1352.4945923143248,0,True,0.05877466757110017,0.1735925126280014,0.2832526078320063,0.0

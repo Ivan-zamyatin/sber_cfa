@@ -1,0 +1,92 @@
+[
+  {
+    "parameter": "funding_principal",
+    "value": 1000000000,
+    "unit": "RUB",
+    "status": "user case"
+  },
+  {
+    "parameter": "funding_term",
+    "value": 30,
+    "unit": "calendar days",
+    "status": "user case"
+  },
+  {
+    "parameter": "valuation_datetime",
+    "value": "",
+    "unit": "Europe/Moscow",
+    "status": "choose"
+  },
+  {
+    "parameter": "funding_start_date",
+    "value": "",
+    "unit": "date",
+    "status": "choose"
+  },
+  {
+    "parameter": "bank_spread_bps",
+    "value": "",
+    "unit": "bp per annum",
+    "status": "bank data or explicit scenario"
+  },
+  {
+    "parameter": "fixed_offer_pct",
+    "value": "",
+    "unit": "percent per annum",
+    "status": "optional quote; otherwise only threshold"
+  },
+  {
+    "parameter": "repo_plan",
+    "value": "REPO_0",
+    "unit": "",
+    "status": "suggested scenario; confirm"
+  },
+  {
+    "parameter": "broker_other_fees",
+    "value": "",
+    "unit": "RUB or explicit formula",
+    "status": "unknown; do not silently set zero"
+  },
+  {
+    "parameter": "interest_day_count",
+    "value": "",
+    "unit": "ACT/365 or ACT/ACT etc",
+    "status": "confirm contract"
+  },
+  {
+    "parameter": "ofz_quantity_each",
+    "value": "",
+    "unit": "units per ISIN",
+    "status": "choose hypothetical or actual portfolio"
+  },
+  {
+    "parameter": "haircut_each",
+    "value": "",
+    "unit": "percent per ISIN",
+    "status": "confirm relevant regime or scenario"
+  },
+  {
+    "parameter": "stress_price_drop",
+    "value": "",
+    "unit": "percent",
+    "status": "choose scenario"
+  },
+  {
+    "parameter": "stress_haircut_increase",
+    "value": "",
+    "unit": "percentage points",
+    "status": "choose scenario"
+  },
+  {
+    "parameter": "scenario_probabilities",
+    "value": "",
+    "unit": "sum to 1",
+    "status": "optional; only for expected cost"
+  },
+  {
+    "parameter": "fixed_fee_allocation",
+    "value": "",
+    "unit": "incremental or allocated",
+    "status": "choose"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "plan": "REPO_0",
+    "monthly_fixed_rub": 0,
+    "trading_pct_per_calendar_day": 0.00015,
+    "clearing_pct_per_calendar_day": 0.00038,
+    "total_pct_per_calendar_day": 0.00053,
+    "scope": "CCP fixed-rate repo; excludes open-date and interim-interest",
+    "retrieved_date": "2026-12-11",
+    "effective_from": "",
+    "historical_applicability": "not_verified",
+    "source_url": "https://www.moex.com/ru/markets/money/rates/",
+    "eligibility_note": "Confirm participant plan; additional charges excluded"
+  },
+  {
+    "plan": "REPO_150",
+    "monthly_fixed_rub": 150000,
+    "trading_pct_per_calendar_day": 0.000105,
+    "clearing_pct_per_calendar_day": 0.000266,
+    "total_pct_per_calendar_day": 0.000371,
+    "scope": "CCP fixed-rate repo; excludes open-date and interim-interest",
+    "retrieved_date": "2026-12-11",
+    "effective_from": "",
+    "historical_applicability": "not_verified",
+    "source_url": "https://www.moex.com/ru/markets/money/rates/",
+    "eligibility_note": "Confirm participant plan; additional charges excluded"
+  },
+  {
+    "plan": "REPO_500",
+    "monthly_fixed_rub": 500000,
+    "trading_pct_per_calendar_day": 8.1e-05,
+    "clearing_pct_per_calendar_day": 0.0002052,
+    "total_pct_per_calendar_day": 0.0002862,
+    "scope": "CCP fixed-rate repo; excludes open-date and interim-interest",
+    "retrieved_date": "2026-12-11",
+    "effective_from": "",
+    "historical_applicability": "not_verified",
+    "source_url": "https://www.moex.com/ru/markets/money/rates/",
+    "eligibility_note": "Confirm participant plan; additional charges excluded"
+  },
+  {
+    "plan": "REPO_6500",
+    "monthly_fixed_rub": 6500000,
+    "trading_pct_per_calendar_day": 6.3e-05,
+    "clearing_pct_per_calendar_day": 0.0001596,
+    "total_pct_per_calendar_day": 0.0002226,
+    "scope": "CCP fixed-rate repo; excludes open-date and interim-interest",
+    "retrieved_date": "2026-12-11",
+    "effective_from": "",
+    "historical_applicability": "not_verified",
+    "source_url": "https://www.moex.com/ru/markets/money/rates/",
+    "eligibility_note": "Confirm participant plan; additional charges excluded"
+  },
+  {
+    "plan": "REPO_16250",
+    "monthly_fixed_rub": 16250000,
+    "trading_pct_per_calendar_day": 4.5e-05,
+    "clearing_pct_per_calendar_day": 0.000114,
+    "total_pct_per_calendar_day": 0.000159,
+    "scope": "CCP fixed-rate repo; excludes open-date and interim-interest",
+    "retrieved_date": "2026-12-11",
+    "effective_from": "",
+    "historical_applicability": "not_verified",
+    "source_url": "https://www.moex.com/ru/markets/money/rates/",
+    "eligibility_note": "Confirm participant plan; additional charges excluded"
+  },
+  {
+    "plan": "REPO_32500",
+    "monthly_fixed_rub": 32500000,
+    "trading_pct_per_calendar_day": 3e-05,
+    "clearing_pct_per_calendar_day": 7.6e-05,
+    "total_pct_per_calendar_day": 0.000106,
+    "scope": "CCP fixed-rate repo; excludes open-date and interim-interest",
+    "retrieved_date": "2026-12-11",
+    "effective_from": "",
+    "historical_applicability": "not_verified",
+    "source_url": "https://www.moex.com/ru/markets/money/rates/",
+    "eligibility_note": "Confirm participant plan; additional charges excluded"
+  },
+  {
+    "plan": "REPO_CI",
+    "monthly_fixed_rub": 0,
+    "trading_pct_per_calendar_day": 7.75e-05,
+    "clearing_pct_per_calendar_day": 0.0001965,
+    "total_pct_per_calendar_day": 0.000274,
+    "scope": "CCP fixed-rate repo; excludes open-date and interim-interest",
+    "retrieved_date": "2026-12-11",
+    "effective_from": "",
+    "historical_applicability": "not_verified",
+    "source_url": "https://www.moex.com/ru/markets/money/rates/",
+    "eligibility_note": "REPO_CI has qualifying conditions"
+  }
+]

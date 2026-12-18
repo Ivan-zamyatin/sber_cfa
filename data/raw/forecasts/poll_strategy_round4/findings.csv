@@ -1,0 +1,3 @@
+﻿meeting_date,publication_date,source,forecast_pct,n,distribution,before_t7,status,url,note
+2021-12-17,2021-12-16,"ТАСС, перепечатка Русского стандарта",8.5,21 перечисленный прогноз,"13 или более точечных 8,5; 2 диапазона",False,median_reconstructed,https://www.rsb.ru/press-center/publications/2021/161221-2/,"Медиана 8,5 следует из большинства точечных прогнозов в опубликованном перечне; после t−7."
+2024-04-26,2024-04-22,Ведомости,16,,,False,consensus_only,https://www.vedomosti.ru/economics/articles/2024/04/22/1033212-konsensus-prognoz-vedomostei-tsb-vnov-ostavit-klyuchevuyu-stavku,Статья доступна частично; распределение и размер выборки не установлены; не считать медианой.

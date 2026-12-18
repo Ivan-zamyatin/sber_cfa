@@ -1,0 +1,437 @@
+table,field,arrow_type,key,null_count
+bank_assets,series_id,string,False,0
+bank_assets,method,string,True,0
+bank_assets,regnum,string,True,12
+bank_assets,instrument_id,string,False,12
+bank_assets,bank_name,string,True,0
+bank_assets,report_date,date32[day],True,40
+bank_assets,value_date,date32[day],False,40
+bank_assets,period_label,string,True,18239
+bank_assets,zero_assets,bool,False,0
+bank_assets,publication_date,date32[day],False,14507
+bank_assets,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+bank_assets,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+bank_assets,snapshot_only,bool,False,0
+bank_assets,value,int64,False,0
+bank_assets,assets_rub,int64,False,0
+bank_assets,unit,string,False,0
+bank_assets,status,string,False,0
+bank_assets,source,string,False,0
+bank_assets,source_member,string,False,0
+bank_assets,vintage,string,False,0
+bank_assets,source_rank,int64,False,349
+bank_assets,source_check,string,False,17930
+bank_assets,source_provider,string,False,17930
+bank_assets,source_location,string,False,17930
+bank_assets,source_exclusion,string,False,18261
+bank_assets,source_nko,string,False,4023
+bank_assets,source_note,string,False,14645
+bank_assets,matches_bank_panel,bool,False,40
+bank_assets,event_ts,"timestamp[us, tz=Europe/Moscow]",False,18279
+bank_assets,published_ts,"timestamp[us, tz=Europe/Moscow]",False,18279
+bank_groups,group_method,string,True,0
+bank_groups,month_start,date32[day],True,0
+bank_groups,regnum,string,True,0
+bank_groups,bank_name,string,False,0
+bank_groups,report_date,date32[day],False,0
+bank_groups,publication_date,date32[day],False,0
+bank_groups,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+bank_groups,rank_observed,int64,False,0
+bank_groups,top5,bool,False,0
+bank_groups,top10,bool,False,0
+bank_groups,assets_rub,int64,False,0
+bank_groups,eligible_count,int64,False,0
+bank_groups,matches_bank_panel,bool,False,0
+bank_groups,source,string,False,0
+bank_groups,vintage,string,False,0
+bank_panel,zero_balance,bool,False,0
+bank_panel,value_date,date32[day],True,0
+bank_panel,bank_id,string,True,0
+bank_panel,bank_name,string,False,0
+bank_panel,instrument_id,string,False,0
+bank_panel,series_id,string,False,0
+bank_panel,value,int64,False,0
+bank_panel,unit,string,False,0
+bank_panel,assets_gross_rub,int64,False,0
+bank_panel,status,string,False,0
+bank_panel,source,string,False,0
+bank_panel,vintage,string,False,0
+bank_panel,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+bank_panel,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+bank_panel,snapshot_only,bool,False,0
+bank_panel,cbr_312_all_rub,int64,False,152
+bank_panel,cbr_312_rub,int64,False,14629
+bank_panel,cbr_329_all_rub,int64,False,152
+bank_panel,cbr_329_rub,int64,False,14629
+bank_panel,borrowed_loans_all_rub,int64,False,152
+bank_panel,borrowed_resident_rub,int64,False,14629
+bank_panel,borrowed_nonresident_rub,int64,False,14629
+bank_panel,borrowed_loans_rub,int64,False,14629
+bank_panel,borrowed_other_all_rub,int64,False,152
+bank_panel,borrowed_other_rub,int64,False,14629
+bank_panel,placed_loans_all_rub,int64,False,152
+bank_panel,placed_resident_rub,int64,False,14629
+bank_panel,placed_nonresident_rub,int64,False,14629
+bank_panel,placed_loans_rub,int64,False,14629
+bank_panel,placed_other_all_rub,int64,False,152
+bank_panel,placed_other_rub,int64,False,14629
+bank_panel,cbr_rub,int64,False,14629
+bank_panel,cbr_deposits_312_rub,int64,False,14629
+bank_panel,corr_cbr_rub,int64,False,14629
+bank_panel,borrowed_rub,int64,False,14629
+bank_panel,placed_rub,int64,False,14629
+bank_panel,cbr_share,double,False,15272
+bank_panel,net_lending_to_assets,double,False,14629
+bank_panel,assets_ex303_rub,int64,False,152
+bank_panel,masked_section3_liabilities_rub,int64,False,15554
+bank_panel,masked_section3_assets_rub,int64,False,15554
+bank_panel,cbr_all_rub,int64,False,152
+bank_panel,asset_303_rub,int64,False,152
+bank_panel,asset_706_rub,int64,False,152
+bank_panel,asset_707_rub,int64,False,152
+bank_panel,asset_708_rub,int64,False,152
+bank_panel,is_bna,bool,False,0
+bank_panel,section3_overdue_317_rub,int64,False,152
+bank_panel,section2_liabilities_rub,int64,False,0
+bank_panel,funding_joint_proxy_rub,int64,False,152
+bank_panel,asset_measure,string,False,0
+bank_panel,gross_rank,int64,False,14
+bank_panel,capital_status,string,False,0
+bank_panel,capital_rub,int64,False,41
+bank_panel,capital_source,string,False,0
+bank_panel,capital_vintage,string,False,0
+bank_panel,published_ts,"timestamp[us, tz=Europe/Moscow]",False,15706
+bank_panel,event_ts,"timestamp[us, tz=Europe/Moscow]",False,15706
+collateral,instrument_id,string,True,0
+collateral,isin,string,False,0
+collateral,series_id,string,True,0
+collateral,value_date,date32[day],True,0
+collateral,value,"decimal128(7, 3)",False,0
+collateral,unit,string,False,0
+collateral,status,string,False,0
+collateral,source,string,False,0
+collateral,vintage,string,False,0
+collateral,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+collateral,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+collateral,snapshot_only,bool,False,0
+collateral,maturity,date32[day],False,0
+collateral,face_value_rub,"decimal128(6, 2)",False,0
+collateral,coupon_rate,"decimal128(3, 3)",False,0
+collateral,coupon_number,int64,False,2282
+collateral,coupon_rub,"decimal128(4, 2)",False,2282
+collateral,principal_rub,"decimal128(6, 2)",False,2282
+collateral,clean_pct,"decimal128(6, 3)",False,70
+collateral,accrued_rub,"decimal128(4, 2)",False,70
+collateral,dirty_rub,"decimal128(7, 3)",False,70
+collateral,board,string,False,70
+collateral,settlement_date,date32[day],False,2350
+collateral,price_source,string,False,70
+collateral,accrual_method,string,False,70
+collateral,vendor_fetched_ts,"timestamp[us, tz=Europe/Moscow]",False,72
+collateral,vendor_url,string,False,72
+collateral,vendor_volume,int64,False,72
+collateral,vendor_vintage,string,False,72
+collateral,accrued_model_rub,"decimal128(4, 2)",False,72
+collateral,coupon_start,date32[day],False,72
+collateral,next_coupon,date32[day],False,72
+collateral,snapshot_ts,"timestamp[us, tz=Europe/Moscow]",False,2350
+collateral,finmarket_diff_pp,"decimal128(3, 3)",False,2346
+collateral,quantity_units,int64,False,2352
+collateral,haircut,double,False,2352
+collateral,event_ts,"timestamp[us, tz=Europe/Moscow]",False,2352
+collateral,published_ts,"timestamp[us, tz=Europe/Moscow]",False,2352
+collateral_stress,series_id,string,False,0
+collateral_stress,instrument_id,string,True,0
+collateral_stress,isin,string,False,0
+collateral_stress,value_date,date32[day],True,0
+collateral_stress,value,"decimal128(10, 2)",False,0
+collateral_stress,unit,string,False,0
+collateral_stress,status,string,False,0
+collateral_stress,snapshot_only,bool,False,0
+collateral_stress,source,string,False,0
+collateral_stress,vintage,string,False,0
+collateral_stress,base_sha256,string,False,0
+collateral_stress,price_source,string,False,0
+collateral_stress,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+collateral_stress,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+collateral_stress,clean_shock,"decimal128(2, 2)",True,0
+collateral_stress,haircut_assumption,"decimal128(1, 1)",True,0
+collateral_stress,base_clean_pct,"decimal128(5, 3)",False,0
+collateral_stress,base_accrued_rub,"decimal128(3, 2)",False,0
+collateral_stress,base_dirty_rub,"decimal128(5, 2)",False,0
+collateral_stress,stress_dirty_rub,"decimal128(5, 2)",False,0
+collateral_stress,capacity_per_bond_rub,"decimal128(5, 2)",False,0
+collateral_stress,funding_rub,"decimal128(12, 2)",True,0
+collateral_stress,min_stress_market_value_rub,"decimal128(12, 2)",False,0
+collateral_stress,required_qty,int64,False,0
+collateral_stress,required_base_market_value_rub,"decimal128(12, 2)",False,0
+collateral_stress,unshocked_min_qty,int64,False,0
+collateral_stress,stress_shortfall_rub,"decimal128(10, 2)",False,0
+collateral_stress,stress_dirty_exact_rub,"decimal128(10, 7)",False,0
+collateral_stress,capacity_exact_rub,"decimal128(11, 8)",False,0
+collateral_stress,additional_qty,int64,False,0
+collateral_stress,headroom_after_topup_rub,"decimal128(5, 2)",False,0
+collateral_stress,published_ts,"timestamp[us, tz=Europe/Moscow]",False,18
+collateral_stress,event_ts,"timestamp[us, tz=Europe/Moscow]",False,18
+gov_zero,date,date32[day],True,0
+gov_zero,value_date,date32[day],False,0
+gov_zero,tenor_years,double,True,0
+gov_zero,yield,double,False,0
+gov_zero,yield_cc,double,False,8700
+gov_zero,discount_factor,double,False,8700
+gov_zero,value,double,False,0
+gov_zero,quarter_last,bool,False,0
+gov_zero,quarter_closed,bool,False,0
+gov_zero,quarter,string,False,0
+gov_zero,compounding,string,False,8700
+gov_zero,day_count,string,False,0
+gov_zero,support,string,False,0
+gov_zero,currency,string,False,0
+gov_zero,instrument_id,string,False,0
+gov_zero,series_id,string,False,0
+gov_zero,unit,string,False,0
+gov_zero,status,string,False,0
+gov_zero,source,string,False,0
+gov_zero,vintage,string,False,0
+gov_zero,event_ts,"timestamp[us, tz=Europe/Moscow]",False,72936
+gov_zero,published_ts,"timestamp[us, tz=Europe/Moscow]",False,72936
+gov_zero,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+gov_zero,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+liquidity,value_date,date32[day],True,0
+liquidity,credited_date,date32[day],False,2259
+liquidity,deficit_rub,int64,False,0
+liquidity,deficit_ex_accounts_rub,int64,False,0
+liquidity,standard_claims_rub,int64,False,0
+liquidity,repo_fx_auctions_rub,int64,False,0
+liquidity,secured_loan_auctions_rub,int64,False,0
+liquidity,repo_fx_standing_rub,int64,False,0
+liquidity,secured_loan_standing_rub,int64,False,0
+liquidity,standard_liabilities_rub,int64,False,0
+liquidity,deposit_auctions_rub,int64,False,0
+liquidity,standing_deposits_rub,int64,False,0
+liquidity,cbr_bonds_rub,int64,False,0
+liquidity,nonstandard_net_rub,int64,False,0
+liquidity,current_accounts_rub,int64,False,0
+liquidity,required_avg_rub,int64,False,0
+liquidity,uor_preliminary,bool,False,2259
+liquidity,known_drain_rub,int64,False,2259
+liquidity,value,int64,False,0
+liquidity,event_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+liquidity,published_ts,"timestamp[us, tz=Europe/Moscow]",False,2259
+liquidity,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+liquidity,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+liquidity,series_id,string,False,0
+liquidity,instrument_id,string,False,0
+liquidity,unit,string,False,0
+liquidity,status,string,False,0
+liquidity,vintage,string,False,0
+liquidity,source,string,False,0
+liquidity_factors,value_date,date32[day],True,0
+liquidity_factors,cash_flow_rub,int64,False,0
+liquidity_factors,government_and_other_flow_rub,int64,False,0
+liquidity_factors,domestic_debt_flow_rub,int64,False,0
+liquidity_factors,treasury_deposits_flow_rub,int64,False,0
+liquidity_factors,treasury_repo_flow_rub,int64,False,0
+liquidity_factors,minfin_fx_flow_rub,int64,False,0
+liquidity_factors,cbr_fx_flow_rub,int64,False,0
+liquidity_factors,cbr_liquidity_flow_rub,int64,False,0
+liquidity_factors,net_flow_rub,int64,False,0
+liquidity_factors,value,int64,False,0
+liquidity_factors,event_ts,"timestamp[us, tz=Europe/Moscow]",False,1479
+liquidity_factors,published_ts,"timestamp[us, tz=Europe/Moscow]",False,1479
+liquidity_factors,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+liquidity_factors,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+liquidity_factors,series_id,string,False,0
+liquidity_factors,instrument_id,string,False,0
+liquidity_factors,status,string,False,0
+liquidity_factors,unit,string,False,0
+liquidity_factors,vintage,string,False,0
+liquidity_factors,source,string,False,0
+overnight,trade_date,date32[day],True,0
+overnight,value_date,date32[day],False,0
+overnight,key_rate,double,False,0
+overnight,corridor_low,double,False,0
+overnight,corridor_high,double,False,0
+overnight,miacr,double,False,9
+overnight,ruonia,double,False,16
+overnight,min_rate,double,False,512
+overnight,q25,double,False,512
+overnight,q75,double,False,512
+overnight,max_rate,double,False,512
+overnight,rusfar_on,double,False,105
+overnight,rusfar_1m,double,False,114
+overnight,value,double,False,16
+overnight,volume_rub,int64,False,33
+overnight,n_trades,int32,False,512
+overnight,n_banks,int32,False,512
+overnight,status_xml,int8,False,495
+overnight,outside_corridor,bool,False,16
+overnight,ruonia_update_ts,"timestamp[us, tz=Europe/Moscow]",False,16
+overnight,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+overnight,event_ts,"timestamp[us, tz=Europe/Moscow]",False,1967
+overnight,published_ts,"timestamp[us, tz=Europe/Moscow]",False,1967
+overnight,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+overnight,series_id,string,False,0
+overnight,instrument_id,string,False,0
+overnight,status,string,False,0
+overnight,source,string,False,0
+overnight,unit,string,False,0
+overnight,vintage,string,False,0
+policy,event_id,string,True,0
+policy,series_id,string,False,0
+policy,instrument_id,string,False,0
+policy,status,string,False,0
+policy,action,string,False,1
+policy,unit,string,False,0
+policy,vintage,string,False,0
+policy,source,string,False,0
+policy,decision_source,string,False,5
+policy,schedule_source,string,False,0
+policy,time_basis,string,False,0
+policy,effective_status,string,False,0
+policy,scheduled,bool,False,0
+policy,meeting_date,date32[day],False,0
+policy,value_date,date32[day],False,0
+policy,effective_date,date32[day],False,5
+policy,corridor_date,date32[day],False,1
+policy,release_ts,"timestamp[us, tz=Europe/Moscow]",False,5
+policy,event_ts,"timestamp[us, tz=Europe/Moscow]",False,5
+policy,published_ts,"timestamp[us, tz=Europe/Moscow]",False,68
+policy,available_ts,"timestamp[us, tz=Europe/Moscow]",False,1
+policy,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+policy,value,double,False,1
+policy,announced_rate,double,False,1
+policy,change_bp,double,False,1
+policy,corridor_low,double,False,1
+policy,corridor_high,double,False,1
+products,series_id,string,True,0
+products,instrument_id,string,False,0
+products,client_type,string,False,0
+products,instrument,string,False,0
+products,segment,string,False,0
+products,maturity_label,string,False,0
+products,maturity_bucket,string,False,0
+products,maturity_from,string,False,261
+products,maturity_to,string,False,1493
+products,bucket_type,string,False,0
+products,rate_type,string,False,5497
+products,currency,string,False,0
+products,unit,string,False,0
+products,status,string,False,0
+products,source,string,False,0
+products,source_sheet,string,False,0
+products,vintage,string,False,0
+products,parent_segment,string,False,5390
+products,month,date32[day],True,0
+products,value_date,date32[day],False,0
+products,report_date,date32[day],False,5390
+products,rate,double,False,17
+products,value,double,False,17
+products,turnover_share,double,False,124
+products,avg_term_months,double,False,5390
+products,amount_rub,int64,False,5390
+products,loan_count,int64,False,5390
+products,source_row,int64,False,0
+products,subsidized,bool,False,5497
+products,in_partition,bool,False,0
+products,in_last_60m,bool,False,0
+products,event_ts,"timestamp[us, tz=Europe/Moscow]",False,5497
+products,published_ts,"timestamp[us, tz=Europe/Moscow]",False,5497
+products,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+products,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+repo_backtest,series_id,string,False,0
+repo_backtest,instrument_id,string,False,0
+repo_backtest,strategy,string,True,0
+repo_backtest,leg_no,int64,True,0
+repo_backtest,leg_start,date32[day],False,0
+repo_backtest,leg_end,date32[day],False,0
+repo_backtest,calendar_days,int64,False,0
+repo_backtest,value_date,date32[day],False,0
+repo_backtest,rate_used,"decimal128(18, 18)",False,0
+repo_backtest,rate_type,string,False,0
+repo_backtest,day_count,string,False,0
+repo_backtest,borrowed_rub,int64,False,0
+repo_backtest,interest_rub,"decimal128(18, 10)",False,0
+repo_backtest,value,"decimal128(10, 2)",False,0
+repo_backtest,unit,string,False,0
+repo_backtest,status,string,False,0
+repo_backtest,source,string,False,0
+repo_backtest,reference_url,string,False,0
+repo_backtest,vintage,string,False,0
+repo_backtest,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+repo_backtest,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+repo_backtest,snapshot_only,bool,False,0
+repo_backtest,holiday_trade_count,int64,False,14
+repo_backtest,event_ts,"timestamp[us, tz=Europe/Moscow]",False,15
+repo_backtest,published_ts,"timestamp[us, tz=Europe/Moscow]",False,15
+repo_backtest,fee_rub,double,False,15
+repo_backtest,bank_spread,double,False,15
+repo_backtest,fixed_quote,double,False,15
+reserve_periods,pu_id,string,True,0
+reserve_periods,status,string,False,0
+reserve_periods,schedule_note,string,False,89
+reserve_periods,spread_method,string,False,0
+reserve_periods,series_id,string,False,0
+reserve_periods,instrument_id,string,False,0
+reserve_periods,unit,string,False,0
+reserve_periods,vintage,string,False,0
+reserve_periods,source,string,False,0
+reserve_periods,schedule_source,string,False,0
+reserve_periods,start_date,date32[day],False,0
+reserve_periods,end_inclusive,date32[day],False,0
+reserve_periods,end_exclusive,date32[day],False,0
+reserve_periods,reporting_month,date32[day],False,0
+reserve_periods,regulation_start,date32[day],False,0
+reserve_periods,regulation_end,date32[day],False,0
+reserve_periods,value_date,date32[day],False,0
+reserve_periods,days,int16,False,0
+reserve_periods,avg_current_accounts_rub,int64,False,1
+reserve_periods,avg_special_reserves_rub,int64,False,1
+reserve_periods,avg_deficit_rub,int64,False,1
+reserve_periods,avg_market_liquidity_need_rub,int64,False,1
+reserve_periods,avg_auction_absorption_rub,int64,False,1
+reserve_periods,avg_auction_provision_rub,int64,False,1
+reserve_periods,avg_standing_net_rub,int64,False,1
+reserve_periods,avg_special_net_rub,int64,False,1
+reserve_periods,key_change_bp,int64,False,1
+reserve_periods,ruonia_spread_bp,int64,False,1
+reserve_periods,avg_ruonia_outstanding_rub,int64,False,1
+reserve_periods,value,int64,False,1
+reserve_periods,schedule_known_ts,"timestamp[us, tz=Europe/Moscow]",False,96
+reserve_periods,event_ts,"timestamp[us, tz=Europe/Moscow]",False,96
+reserve_periods,published_ts,"timestamp[us, tz=Europe/Moscow]",False,96
+reserve_periods,available_ts,"timestamp[us, tz=Europe/Moscow]",False,1
+reserve_periods,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+swaps,family,string,False,0
+swaps,tenor,string,False,0
+swaps,fixing_index,string,False,0
+swaps,index,string,False,0
+swaps,currency,string,False,0
+swaps,provider_id,string,True,0
+swaps,instrument_id,string,False,0
+swaps,series_id,string,False,0
+swaps,quote_type,string,False,0
+swaps,source,string,False,0
+swaps,source_file,string,False,0
+swaps,unit,string,False,0
+swaps,vintage,string,False,0
+swaps,status,string,False,0
+swaps,contributor,string,False,68981
+swaps,collateral,string,False,68981
+swaps,conventions_id,string,False,68981
+swaps,value_date,date32[day],True,0
+swaps,start_date,date32[day],False,68981
+swaps,end_date,date32[day],False,68981
+swaps,start,date32[day],False,68981
+swaps,maturity,date32[day],False,68981
+swaps,quote_ts,"timestamp[us, tz=Europe/Moscow]",False,68981
+swaps,event_ts,"timestamp[us, tz=Europe/Moscow]",False,68981
+swaps,published_ts,"timestamp[us, tz=Europe/Moscow]",False,68981
+swaps,available_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+swaps,ingested_ts,"timestamp[us, tz=Europe/Moscow]",False,0
+swaps,value,double,False,0
+swaps,mid,double,False,26957
+swaps,bid,double,False,68981
+swaps,ask,double,False,68981
+swaps,meeting_date_flag,bool,False,0
+swaps,unchanged_run,int32,False,0

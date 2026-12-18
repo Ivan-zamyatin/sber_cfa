@@ -1,0 +1,6 @@
+file,date,tradetime,nodes,securities,two_sided_bonds,development
+gov14.json,2014-06-30,18:39:51,11,19,16,True
+gov16.json,2016-12-30,18:39:50,11,17,17,True
+gov19.json,2019-12-30,18:39:57,11,20,20,True
+gov22.json,2022-12-30,18:39:51,11,25,24,False
+goviss.json,2026-12-11,18:54:59,11,29,29,False

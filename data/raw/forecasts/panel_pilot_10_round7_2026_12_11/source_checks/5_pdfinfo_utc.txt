@@ -1,0 +1,19 @@
+Author:          Jomon Jara
+Creator:         Microsoft® Publisher 2013
+Producer:        Microsoft® Publisher 2013
+CreationDate:    Mon Apr 27 14:28:01 2020 UTC
+ModDate:         Mon Apr 27 14:31:47 2020 UTC
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          yes
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           12
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       1174673 bytes
+Optimized:       no
+PDF version:     1.6

@@ -1,0 +1,192 @@
+{
+  "accrual_ends_after_pu_cutoff": {
+    "93208": 392,
+    "93220": 399,
+    "93232": 398
+  },
+  "as_of": "2024-12-13 13:00:00+03:00",
+  "common_on": {
+    "days": 1857,
+    "first": "2019-05-06",
+    "last": "2026-11-30"
+  },
+  "curve_scenarios": 2134,
+  "development_overlap": {
+    "days": 754,
+    "first": "2019-05-06",
+    "last": "2022-06-30",
+    "scheduled": 25,
+    "scheduled_changes": 19,
+    "unscheduled": 3
+  },
+  "flows": {
+    "calendar": 10,
+    "offset_candidate": 152,
+    "unresolved": 96
+  },
+  "last_joint_payment": "2025-05-06",
+  "last_short_forecast": "2025-05-06",
+  "ledger_rows": 1948,
+  "origins_in_pu_holdout": 523,
+  "policy_time": {
+    "next_day": 4,
+    "pending": 1,
+    "release_filename_proxy": 63
+  },
+  "product_holdout": {
+    "n": 31,
+    "start": "2024-04-01"
+  },
+  "product_routes": {
+    "differences": 8,
+    "ecm": 6,
+    "uncertain": 2
+  },
+  "pu_holdout": {
+    "n": 19,
+    "start": "2025-05-07"
+  },
+  "raw": {
+    "expected": 2013,
+    "extra": [],
+    "found": 2013,
+    "initial": 1950,
+    "mismatched": [],
+    "missing": []
+  },
+  "ruonia_by_update": 1459,
+  "scheduled_periods": 0,
+  "scheduled_policy": 0,
+  "strict_gap_missing": 1853,
+  "tables": {
+    "bank_assets": {
+      "all_null": [
+        "event_ts",
+        "published_ts"
+      ],
+      "rows": 18279,
+      "strict_rows": 3690
+    },
+    "bank_groups": {
+      "all_null": [],
+      "rows": 730,
+      "strict_rows": 390
+    },
+    "bank_panel": {
+      "all_null": [
+        "published_ts",
+        "event_ts"
+      ],
+      "rows": 15706,
+      "strict_rows": 0
+    },
+    "collateral": {
+      "all_null": [
+        "quantity_units",
+        "haircut",
+        "event_ts",
+        "published_ts"
+      ],
+      "rows": 2352,
+      "strict_rows": 0
+    },
+    "collateral_stress": {
+      "all_null": [
+        "published_ts",
+        "event_ts"
+      ],
+      "rows": 18,
+      "strict_rows": 0
+    },
+    "gov_zero": {
+      "all_null": [
+        "event_ts",
+        "published_ts"
+      ],
+      "rows": 72936,
+      "strict_rows": 0
+    },
+    "liquidity": {
+      "all_null": [
+        "credited_date",
+        "uor_preliminary",
+        "known_drain_rub",
+        "published_ts"
+      ],
+      "rows": 2259,
+      "strict_rows": 0
+    },
+    "liquidity_factors": {
+      "all_null": [
+        "event_ts",
+        "published_ts"
+      ],
+      "rows": 1479,
+      "strict_rows": 0
+    },
+    "overnight": {
+      "all_null": [
+        "event_ts",
+        "published_ts"
+      ],
+      "rows": 1967,
+      "strict_rows": 0
+    },
+    "policy": {
+      "all_null": [
+        "published_ts"
+      ],
+      "rows": 68,
+      "strict_rows": 51
+    },
+    "products": {
+      "all_null": [
+        "rate_type",
+        "subsidized",
+        "event_ts",
+        "published_ts"
+      ],
+      "rows": 5497,
+      "strict_rows": 0
+    },
+    "repo_backtest": {
+      "all_null": [
+        "event_ts",
+        "published_ts",
+        "fee_rub",
+        "bank_spread",
+        "fixed_quote"
+      ],
+      "rows": 15,
+      "strict_rows": 0
+    },
+    "reserve_periods": {
+      "all_null": [
+        "schedule_known_ts",
+        "event_ts",
+        "published_ts"
+      ],
+      "rows": 96,
+      "strict_rows": 0
+    },
+    "swaps": {
+      "all_null": [
+        "contributor",
+        "collateral",
+        "conventions_id",
+        "start_date",
+        "end_date",
+        "start",
+        "maturity",
+        "quote_ts",
+        "event_ts",
+        "published_ts",
+        "bid",
+        "ask"
+      ],
+      "rows": 68981,
+      "strict_rows": 0
+    }
+  },
+  "version": "1.0-rc1"
+}

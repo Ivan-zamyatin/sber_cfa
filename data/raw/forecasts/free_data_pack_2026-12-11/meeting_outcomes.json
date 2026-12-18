@@ -1,0 +1,27 @@
+[
+  {
+    "meeting_date": "2024-07-26",
+    "announced_rate_pct": 18,
+    "source_url": "https://www.cbr.ru/press/event/?id=18870"
+  },
+  {
+    "meeting_date": "2024-09-13",
+    "announced_rate_pct": 19,
+    "source_url": "https://www.cbr.ru/eng/press/event/?id=20995"
+  },
+  {
+    "meeting_date": "2024-10-25",
+    "announced_rate_pct": 21,
+    "source_url": "https://www.cbr.ru/press/pr/?file=25102024_133000Key.htm"
+  },
+  {
+    "meeting_date": "2024-12-20",
+    "announced_rate_pct": 21,
+    "source_url": "https://www.cbr.ru/press/pr/?file=20122024_133000key.htm"
+  },
+  {
+    "meeting_date": "2025-06-06",
+    "announced_rate_pct": 20,
+    "source_url": "https://www.cbr.ru/press/PR/?file=06062025_133000key.htm"
+  }
+]

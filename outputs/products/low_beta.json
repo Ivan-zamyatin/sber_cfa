@@ -1,0 +1,8 @@
+{
+  "case": "low_beta",
+  "rhat": 1.003260220193715,
+  "ess_bulk": 1637.4556182680687,
+  "ess_tail": 1160.9346006181866,
+  "divergences": 0,
+  "passed": true
+}

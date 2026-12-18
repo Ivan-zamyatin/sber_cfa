@@ -1,0 +1,8 @@
+{
+  "case": "overshoot",
+  "rhat": 1.0046920233194783,
+  "ess_bulk": 1469.0179445714632,
+  "ess_tail": 921.4634007967521,
+  "divergences": 0,
+  "passed": true
+}

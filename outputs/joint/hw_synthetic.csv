@@ -1,0 +1,2 @@
+source,train,test,noise_bp,true_a,true_sigma,true_lambda0,a,sigma,lambda0,mae_bp,premium_1y_bp
+synthetic,156,52,2,0.65,0.012,-0.3,0.6473871120667075,0.011611799835552515,-0.09491985743920786,9.54232815938673,4.349523167824776

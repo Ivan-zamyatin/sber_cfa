@@ -1,0 +1,18 @@
+Title:           ING THINK | PDF | Our view on next week’s key events
+Producer:        mPDF 8.2.5
+CreationDate:    Fri Dec 11 14:06:51 2026 UTC
+ModDate:         Fri Dec 11 14:06:51 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           12
+Encrypted:       no
+Page size:       595.28 x 841.89 pts (A4)
+Page rot:        0
+File size:       2991893 bytes
+Optimized:       no
+PDF version:     1.4

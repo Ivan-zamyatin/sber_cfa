@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="465" viewBox="0 0 1050 465">
+<rect width="100%" height="100%" fill="white"/><g font-family="Arial, sans-serif" fill="#192d41">
+<text x="32" y="42" text-anchor="start" font-weight="700" font-size="26">Кривая ОФЗ</text>
+<text x="32" y="72" text-anchor="start" font-weight="400" font-size="16">Оценка на выборке разработки   ·   IV квартал 2005 — II квартал 2022</text>
+<text x="32" y="122" text-anchor="start" font-weight="700" font-size="18">Премия за срок на 10 лет, б.п.</text>
+<text x="32" y="146" text-anchor="start" font-weight="400" font-size="14">ACM с двумя факторами, относительно ожиданий под P</text>
+<path d="M78 370.0H554" stroke="#cfd9dd" />
+<text x="66" y="375.0" text-anchor="end" font-weight="400" font-size="13">-100</text>
+<path d="M78 342.85714285714283H554" stroke="#617485" />
+<text x="66" y="347.85714285714283" text-anchor="end" font-weight="400" font-size="13">0</text>
+<path d="M78 315.7142857142857H554" stroke="#cfd9dd" />
+<text x="66" y="320.7142857142857" text-anchor="end" font-weight="400" font-size="13">100</text>
+<path d="M78 288.57142857142856H554" stroke="#cfd9dd" />
+<text x="66" y="293.57142857142856" text-anchor="end" font-weight="400" font-size="13">200</text>
+<path d="M78 261.42857142857144H554" stroke="#cfd9dd" />
+<text x="66" y="266.42857142857144" text-anchor="end" font-weight="400" font-size="13">300</text>
+<path d="M78 234.28571428571428H554" stroke="#cfd9dd" />
+<text x="66" y="239.28571428571428" text-anchor="end" font-weight="400" font-size="13">400</text>
+<path d="M78 207.14285714285714H554" stroke="#cfd9dd" />
+<text x="66" y="212.14285714285714" text-anchor="end" font-weight="400" font-size="13">500</text>
+<path d="M78 180.0H554" stroke="#cfd9dd" />
+<text x="66" y="185.0" text-anchor="end" font-weight="400" font-size="13">600</text>
+<text x="85.21212121212122" y="394" text-anchor="middle" font-weight="400" font-size="13">2006</text>
+<text x="171.75757575757575" y="394" text-anchor="middle" font-weight="400" font-size="13">2009</text>
+<text x="258.3030303030303" y="394" text-anchor="middle" font-weight="400" font-size="13">2012</text>
+<text x="344.8484848484849" y="394" text-anchor="middle" font-weight="400" font-size="13">2015</text>
+<text x="431.3939393939394" y="394" text-anchor="middle" font-weight="400" font-size="13">2018</text>
+<text x="517.939393939394" y="394" text-anchor="middle" font-weight="400" font-size="13">2021</text>
+<polyline points="78.0,331.0 85.2,330.8 92.4,331.9 99.6,335.4 106.8,341.1 114.1,343.4 121.3,346.6 128.5,348.7 135.7,345.7 142.9,340.5 150.1,340.8 157.3,319.6 164.5,285.4 171.8,257.7 179.0,235.8 186.2,243.9 193.4,301.0 200.6,330.5 207.8,319.4 215.0,314.4 222.2,313.2 229.5,307.5 236.7,310.2 243.9,301.8 251.1,305.0 258.3,319.6 265.5,305.5 272.7,318.0 279.9,340.8 287.2,339.3 294.4,323.9 301.6,332.4 308.8,323.8 316.0,299.0 323.2,310.5 330.4,288.1 337.6,194.2 344.8,241.5 352.1,259.3 359.3,251.2 366.5,283.8 373.7,301.3 380.9,315.3 388.1,319.1 395.3,312.3 402.5,325.3 409.8,322.5 417.0,326.5 424.2,328.2 431.4,338.7 438.6,322.9 445.8,306.0 453.0,303.3 460.2,312.2 467.5,328.1 474.7,337.8 481.9,346.7 489.1,338.0 496.3,360.4 503.5,353.1 510.7,354.4 517.9,332.3 525.2,329.7 532.4,330.7 539.6,306.3 546.8,271.8 554.0,305.3" fill="none" stroke="#007d79" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="610" y="122" text-anchor="start" font-weight="700" font-size="18">Ошибка прогноза КБД, б.п.</text>
+<text x="610" y="146" text-anchor="start" font-weight="400" font-size="14">Средняя абсолютная ошибка за 27 кварталов</text>
+<text x="610" y="196" text-anchor="start" font-weight="400" font-size="15">Перенос</text>
+<rect x="701" y="180" width="207.2" height="22" fill="#007d79"/>
+<text x="1008" y="196" text-anchor="end" font-weight="700" font-size="15">82,02</text>
+<text x="610" y="248" text-anchor="start" font-weight="400" font-size="15">ACM × 1</text>
+<rect x="701" y="232" width="234.5" height="22" fill="#557493"/>
+<text x="1008" y="248" text-anchor="end" font-weight="700" font-size="15">92,80</text>
+<text x="610" y="300" text-anchor="start" font-weight="400" font-size="15">ACM × 2</text>
+<rect x="701" y="284" width="237.0" height="22" fill="#557493"/>
+<text x="1008" y="300" text-anchor="end" font-weight="700" font-size="15">93,80</text>
+<text x="610" y="352" text-anchor="start" font-weight="400" font-size="15">ACM × 3</text>
+<rect x="701" y="336" width="225.0" height="22" fill="#557493"/>
+<text x="1008" y="352" text-anchor="end" font-weight="700" font-size="15">89,03</text>
+<text x="610" y="394" text-anchor="start" font-weight="400" font-size="13">Число после ACM обозначает число факторов.</text>
+<path d="M32 415H1016" stroke="#cfd9dd" />
+<text x="32" y="443" text-anchor="start" font-weight="400" font-size="14">Источник — КБД Банка России. Премия оценена внутри рынка ОФЗ. Синхронных нулевых ставок OIS нет.</text>
+</g></svg>

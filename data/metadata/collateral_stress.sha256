@@ -1,0 +1,3 @@
+db788eb7ed91ed965ec356979674fd81ad08f2b9d1dbc1e789f0fdf56e85fb19  data/clean/collateral.parquet
+76275d6d49dbeb98f0ab99a2219b21ac282544de521f298a0ff68e2379e2da54  data/clean/collateral_stress.parquet
+17db373f6dcb96325eeb6da3cc5b7c2de2c77e2f65bf262cb3d8a20cb87ecea5  data/metadata/collateral_stress_check.csv

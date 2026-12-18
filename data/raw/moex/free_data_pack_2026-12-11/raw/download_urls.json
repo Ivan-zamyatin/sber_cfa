@@ -1,0 +1,6 @@
+{
+  "ofz26238_current.json": "https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQOB/securities/SU26238RMFS4.json",
+  "ofz26243_history.json": "https://iss.moex.com/iss/history/engines/stock/markets/bonds/boards/TQOB/securities/SU26243RMFS4.json?from=2024-12-13&till=2024-12-13",
+  "ofz26238_history.json": "https://iss.moex.com/iss/history/engines/stock/markets/bonds/boards/TQOB/securities/SU26238RMFS4.json?from=2024-12-13&till=2024-12-13",
+  "ncc_risk.html": "https://www.nationalclearingcentre.ru/rates/fondMarketRates"
+}

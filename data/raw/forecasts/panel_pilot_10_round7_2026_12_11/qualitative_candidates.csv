@@ -1,0 +1,6 @@
+﻿meeting,publication,organization,direction,rate_pct,source,limitation
+2019-09-06,2019-08-06,ING / Dmitry Dolgin,снижение,,https://think.ing.com/snaps/russian-inflation-slows-on-restrained-tariff-indexation/,Размер снижения не указан; не включен в точечную панель.
+2020-04-24,2020-04-16,Росбанк,снижение преждевременно,,https://api.rosbank.ru/doc/rkg_160420.pdf/d,"Оценка целесообразности снижения, не однозначный точечный прогноз. Квартальные 6% не подменяют прогноз заседания."
+2020-02-07,2020-01-23,Росбанк,повышается вероятность снижения,,https://api.rosbank.ru/doc/rkg_230120.pdf/d,По индексированному тексту PDF. Вероятность и квартальный прогноз не дают точечного прогноза заседания.
+2020-06-19,2020-06-05,ING / Dmitry Dolgin,снижение на 50–100 б.п.,,https://think.ing.com/snaps/russia-inflation-takes-a-pause-in-may/,Диапазон ставки 4.50–5.00%; середина не считается точечным прогнозом.
+2020-06-19,2020-06-12,ING / Dmitry Dolgin,консервативная сторона диапазона снижения 50–100 б.п.,,https://think.ing.com/articles/key-events-in-emea-and-latam-this-week-110620/,"Дата страницы 12 июня, несмотря на 110620 в URL. День t−7; время неизвестно, точечное значение из этой формулировки не присвоено."

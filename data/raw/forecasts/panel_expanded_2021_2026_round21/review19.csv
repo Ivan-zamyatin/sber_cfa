@@ -1,0 +1,13 @@
+﻿meeting,cutoff_msk,publication_msk,organization,rate_pct,status,url,note
+2021-12-17,2021-12-10 13:30,2021-12-08 19:15,Интерфакс,8.50,majority,https://www.interfax.ru/business/808340,Нет индивидуальных ответов.
+2021-12-17,2021-12-10 13:30,2021-12-11,Русский Стандарт,,late,https://www.rsb.ru/press-center/publications/2021/111221-2/,Публикация после 10 декабря.
+2021-12-17,2021-12-10 13:30,2021-12-15,Сбербанк,8.50,late,https://www.vedomosti.ru/economics/news/2021/12/15/900865-sber-prognoziruet-uvelichenie-klyuchevoi-stavki-do-85-v-2021-godu,День инвестора после отсечения.
+2021-02-12,2021-02-05 13:30,2021-02-05,ING,4.25,time_unknown,https://think.ing.com/articles/russia-key-rate-preview-cpi-pressure-leaves-no-more-room-for-cuts/,Метаданные без часов и минут.
+2021-07-23,2021-07-16 13:30,2021-07-08,Sberbank CIB,6.50,scenario,https://www.rbc.ru/finances/08/07/2021/60e6ba659a7947e18324ede6?from=right_column_materials_2,Рост вероятности сценария.
+2023-03-17,2023-03-10 13:30,2023-03-10,ПСБ,,market,https://bonds.finam.ru/comments/item/promsvyazbank-rekomenduem-poka-sokhranyat-zashchitnuyu-strukturu-portfelya-gosbumag/,"Ожидания инвесторов, нет времени."
+2023-12-15,2023-12-08 13:30,2023-11-25 10:00,Совкомбанк,16.00,bank,https://www.rbc.ru/quote/news/article/655f76b09a79474680c6ec4f,Михаил Васильев. 17% условно при разгоне инфляции.
+2023-12-15,2023-12-08 13:30,2023-12-11,Совкомбанк,16.00,late,https://sovcombank.ru/articles/novosti-kompanii/glavnii-analitik-sovkombanka-mihail-vasilev-mi-ozhidaem-chto-bank-rossii-na-blizhaishem-zasedanii-15-dekabrya-povisit-klyuchevuyu-stavku-na-100-b-p-do-16-godovih-,После отсечения. Повторяет прежнюю оценку.
+2025-03-21,2025-03-14 13:30,2025-03-17 13:34,Совкомбанк,21.00,late,https://www.akm.ru/comments/sovkombank_ozhidaet_sokhranenie_klyuchevoy_stavki_tsb_i_smyagenie_ritoriki/?sphrase_id=856579,После 14 марта.
+2026-07-24,2026-07-17 13:30,2026-07-16 09:55,ПСБ,14.25,bank,https://www.finam.ru/publications/item/rynok-ofz-poteryal-pozitivnye-triggery-20260716-0955/,Дмитрий Грицкевич ожидает сохранения ставки. База по решению 19 июня из календаря.
+2026-09-11,2026-09-04 13:30,2026-08-27 13:10,ПСБ,,scenario,https://www.finam.ru/publications/item/argumenty-v-polzu-pauzy-v-tsikle-snizheniya-klyuchevoy-stavki-stanovyatsya-bolee-vesomymi-20260827-1310/,Усиление аргументов за паузу.
+2026-10-23,2026-10-16 13:30,2026-10-01 15:10,ПСБ,,direction,https://www.finam.ru/publications/item/rasschityvat-na-vozobnovlenie-tsikla-snizheniya-klyuchevoy-stavki-tsb-v-oktyabre-poka-ne-prikhoditsya-20261001-1510/,"Не ожидается снижение, отсутствует явный выбор между паузой и повышением."

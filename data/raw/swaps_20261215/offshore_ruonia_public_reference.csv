@@ -1,0 +1,16 @@
+﻿observation_date,cbonds_id,tenor,displayed_quote_pct,actual_published_at,evidence_type,series_url,subgroup_source_url
+2025-09-22,62923,1W,16.9,,public_subgroup_table,https://cbonds.ru/indexes/62923/,https://cbonds.ru/indexes/62927/
+2026-12-02,62927,1M,13.45,,indexed_public_subgroup_table,https://cbonds.ru/indexes/62927/,https://cbonds.ru/indexes/62927/
+2026-12-03,62927,1M,13.45,,indexed_public_subgroup_table,https://cbonds.ru/indexes/62927/,https://cbonds.ru/indexes/72841/
+2026-12-11,62927,1M,16.9,,public_subgroup_table,https://cbonds.ru/indexes/62927/,https://cbonds.ru/indexes/62927/
+2026-12-11,62929,2M,16.75,,public_subgroup_table,https://cbonds.ru/indexes/62929/,https://cbonds.ru/indexes/62927/
+2026-12-11,62931,3M,16.7,,public_subgroup_table,https://cbonds.ru/indexes/62931/,https://cbonds.ru/indexes/62927/
+2026-12-11,62933,6M,16.65,,public_subgroup_table,https://cbonds.ru/indexes/62933/,https://cbonds.ru/indexes/62927/
+2026-12-11,62935,1Y,16.5,,public_subgroup_table,https://cbonds.ru/indexes/62935/,https://cbonds.ru/indexes/62927/
+2026-12-11,62937,2Y,13.05,,public_subgroup_table,https://cbonds.ru/indexes/62937/,https://cbonds.ru/indexes/62927/
+2026-12-11,72835,9M,16.75,,public_subgroup_table,https://cbonds.ru/indexes/72835/,https://cbonds.ru/indexes/62927/
+2026-12-11,72837,3Y,16,,public_subgroup_table,https://cbonds.ru/indexes/72837/,https://cbonds.ru/indexes/62927/
+2026-12-11,72839,4Y,12.9,,public_subgroup_table,https://cbonds.ru/indexes/72839/,https://cbonds.ru/indexes/62927/
+2026-12-11,72841,5Y,15.5,,public_subgroup_table,https://cbonds.ru/indexes/72841/,https://cbonds.ru/indexes/62927/
+2026-12-11,72843,7Y,12.9,,public_subgroup_table,https://cbonds.ru/indexes/72843/,https://cbonds.ru/indexes/62927/
+2026-12-11,72845,10Y,12.9,,public_subgroup_table,https://cbonds.ru/indexes/72845/,https://cbonds.ru/indexes/62927/

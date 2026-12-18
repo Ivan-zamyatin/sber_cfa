@@ -1,0 +1,11 @@
+﻿meeting,cutoff_date,strict_early_banks,strict_banks,conditional_same_day_banks,conditional_banks,qualitative_or_range_candidates,pilot_median_pct,multiple_banks,remaining_banks_to_two,added_strict_banks,revision_search_complete,status,current_pdf_after_cutoff,selected_count,selected_banks,remaining_selected_to_two,late_reports_added,archive_urls_checked,confirmed_archived_by_cutoff
+2019-06-14,2019-06-07,2,ING; Scotiabank,0,,0,7.625,yes,0,0,no,"Пилот, минимум два банка после отбора",0,2,Scotiabank; ING,0,0,0,
+2019-09-06,2019-08-30,2,Credit Suisse; ING,1,Scotiabank,1,6.875,yes,0,0,no,"Пилот, минимум два банка после отбора",1,2,Credit Suisse; ING,0,0,0,
+2019-10-25,2019-10-18,2,ING; Nordea,4,Morgan Stanley; Nordea; Scotiabank; Сбербанк,0,,yes,0,0,no,Не хватает второго банка после исключения спорных пересмотров,1,1,ING,1,0,4,0
+2019-12-13,2019-12-06,2,Nordea; Scotiabank,3,ING; Scotiabank; Росбанк,0,,yes,0,0,no,Не хватает второго банка после исключения спорных пересмотров,1,1,Nordea,1,0,4,0
+2020-02-07,2020-01-31,3,ING; Nordea; Scotiabank,2,ING; Scotiabank,1,6.25,yes,0,0,no,"Пилот, минимум два банка после отбора",1,2,ING; Nordea,0,0,0,
+2020-03-20,2020-03-13,2,Nordea; Scotiabank,1,ING,0,6.0,yes,0,0,no,"Пилот, минимум два банка после отбора",0,2,Scotiabank; Nordea,0,0,0,
+2020-04-24,2020-04-17,2,Nordea; Scotiabank,3,ING; Scotiabank; Сбербанк,1,,yes,0,0,no,Не хватает второго банка после исключения спорных пересмотров,1,1,Nordea,1,0,5,0
+2020-06-19,2020-06-12,2,Nordea; Scotiabank,2,ING; Scotiabank,2,,yes,0,0,no,Не хватает второго банка после исключения спорных пересмотров,1,1,Nordea,1,0,2,0
+2021-06-11,2021-06-04,2,Scotiabank; Росбанк,1,ING,0,5.25,yes,0,0,no,"Пилот, минимум два банка после отбора",0,2,Росбанк; Scotiabank,0,0,0,
+2024-02-16,2024-02-09,2,Scotiabank; ПСБ,0,,0,16.0,yes,0,0,no,"Пилот, минимум два банка после отбора",0,2,Scotiabank; ПСБ,0,0,0,

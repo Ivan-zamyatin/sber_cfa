@@ -1,0 +1,297 @@
+[
+  {
+    "page": 0,
+    "cursor": [
+      [
+        0,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 1000,
+    "cursor": [
+      [
+        1000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 2000,
+    "cursor": [
+      [
+        2000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 3000,
+    "cursor": [
+      [
+        3000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 4000,
+    "cursor": [
+      [
+        4000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 5000,
+    "cursor": [
+      [
+        5000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 6000,
+    "cursor": [
+      [
+        6000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 7000,
+    "cursor": [
+      [
+        7000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 8000,
+    "cursor": [
+      [
+        8000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 9000,
+    "cursor": [
+      [
+        9000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  },
+  {
+    "page": 10000,
+    "cursor": [
+      [
+        10000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": [
+      {
+        "tradedate": "2024-12-12",
+        "assetid1": "SU26238RMFS4",
+        "assetid2": "SUR",
+        "price": 50.88,
+        "price_rub": 510.36,
+        "lpenrate": null,
+        "hpenrate": null,
+        "discount": 12,
+        "discount_l": 12,
+        "discount_h": 12,
+        "rtl": 449.12,
+        "rth": 571.6,
+        "rcl": 47.811,
+        "rch": 53.984,
+        "repodiscount": 9,
+        "fullcovered": 0,
+        "range": 1,
+        "range_start": 0.0,
+        "range_end": 1000000.0,
+        "collateral": 1,
+        "updatetime": "2024-12-11 22:44:44",
+        "limit": 0.0,
+        "isin": "RU000A1038V6",
+        "collateralpercent": 100.0,
+        "fullcoveredlimit": 0
+      },
+      {
+        "tradedate": "2024-12-12",
+        "assetid1": "SU26238RMFS4",
+        "assetid2": "SUR",
+        "price": 50.88,
+        "price_rub": 510.36,
+        "lpenrate": null,
+        "hpenrate": null,
+        "discount": 13,
+        "discount_l": 13,
+        "discount_h": 13,
+        "rtl": 444.01,
+        "rth": 576.71,
+        "rcl": 0,
+        "rch": 0,
+        "repodiscount": 9,
+        "fullcovered": 0,
+        "range": 2,
+        "range_start": 1000000.0,
+        "range_end": 5000000.0,
+        "collateral": 1,
+        "updatetime": "2024-12-11 22:44:44",
+        "limit": 1000000.0,
+        "isin": "RU000A1038V6",
+        "collateralpercent": 100.0,
+        "fullcoveredlimit": 0
+      },
+      {
+        "tradedate": "2024-12-12",
+        "assetid1": "SU26238RMFS4",
+        "assetid2": "SUR",
+        "price": 50.88,
+        "price_rub": 510.36,
+        "lpenrate": null,
+        "hpenrate": null,
+        "discount": 14,
+        "discount_l": 14,
+        "discount_h": 14,
+        "rtl": 438.91,
+        "rth": 581.81,
+        "rcl": 0,
+        "rch": 0,
+        "repodiscount": 9,
+        "fullcovered": 0,
+        "range": 3,
+        "range_start": 5000000.0,
+        "range_end": null,
+        "collateral": 1,
+        "updatetime": "2024-12-11 22:44:44",
+        "limit": 5000000.0,
+        "isin": "RU000A1038V6",
+        "collateralpercent": 100.0,
+        "fullcoveredlimit": 0
+      },
+      {
+        "tradedate": "2024-12-12",
+        "assetid1": "SU26243RMFS4",
+        "assetid2": "SUR",
+        "price": 64.26,
+        "price_rub": 644.75,
+        "lpenrate": null,
+        "hpenrate": null,
+        "discount": 11,
+        "discount_l": 11,
+        "discount_h": 11,
+        "rtl": 573.83,
+        "rth": 715.67,
+        "rcl": 60.707,
+        "rch": 67.859,
+        "repodiscount": 8,
+        "fullcovered": 0,
+        "range": 1,
+        "range_start": 0.0,
+        "range_end": 1000000.0,
+        "collateral": 1,
+        "updatetime": "2024-12-11 22:44:44",
+        "limit": 0.0,
+        "isin": "RU000A106E90",
+        "collateralpercent": 100.0,
+        "fullcoveredlimit": 0
+      },
+      {
+        "tradedate": "2024-12-12",
+        "assetid1": "SU26243RMFS4",
+        "assetid2": "SUR",
+        "price": 64.26,
+        "price_rub": 644.75,
+        "lpenrate": null,
+        "hpenrate": null,
+        "discount": 12,
+        "discount_l": 12,
+        "discount_h": 12,
+        "rtl": 567.38,
+        "rth": 722.12,
+        "rcl": 0,
+        "rch": 0,
+        "repodiscount": 8,
+        "fullcovered": 0,
+        "range": 2,
+        "range_start": 1000000.0,
+        "range_end": 5000000.0,
+        "collateral": 1,
+        "updatetime": "2024-12-11 22:44:44",
+        "limit": 1000000.0,
+        "isin": "RU000A106E90",
+        "collateralpercent": 100.0,
+        "fullcoveredlimit": 0
+      },
+      {
+        "tradedate": "2024-12-12",
+        "assetid1": "SU26243RMFS4",
+        "assetid2": "SUR",
+        "price": 64.26,
+        "price_rub": 644.75,
+        "lpenrate": null,
+        "hpenrate": null,
+        "discount": 13,
+        "discount_l": 13,
+        "discount_h": 13,
+        "rtl": 560.93,
+        "rth": 728.57,
+        "rcl": 0,
+        "rch": 0,
+        "repodiscount": 8,
+        "fullcovered": 0,
+        "range": 3,
+        "range_start": 5000000.0,
+        "range_end": null,
+        "collateral": 1,
+        "updatetime": "2024-12-11 22:44:44",
+        "limit": 5000000.0,
+        "isin": "RU000A106E90",
+        "collateralpercent": 100.0,
+        "fullcoveredlimit": 0
+      }
+    ]
+  },
+  {
+    "page": 11000,
+    "cursor": [
+      [
+        11000,
+        11496,
+        1000
+      ]
+    ],
+    "selected": []
+  }
+]

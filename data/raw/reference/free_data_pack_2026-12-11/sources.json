@@ -1,0 +1,142 @@
+[
+  {
+    "id": "P01",
+    "url": "https://whbl.com/2024/07/02/russia-seen-hiking-rates-by-200-bps-to-18-in-july-as-inflation-quickens-reuters-poll/",
+    "retrieved": "2026-12-11",
+    "evidence_type": "human-checked structured factual extraction",
+    "note": "Распределение 16 ответов даёт медиану 18."
+  },
+  {
+    "id": "P02",
+    "url": "https://www.investing.com/news/economy-news/russian-central-bank-set-to-hike-key-rate-by-another-100-bps-reuters-poll-3596955",
+    "retrieved": "2026-12-11",
+    "evidence_type": "human-checked structured factual extraction",
+    "note": "Опубликован консенсус 19; распределение и именно медиана не подтверждены."
+  },
+  {
+    "id": "P03",
+    "url": "https://www.investing.com/news/economy-news/russian-central-bank-seen-keeping-benchmark-interest-rate-at-18-reuters-poll-3607315",
+    "retrieved": "2026-12-11",
+    "evidence_type": "human-checked structured factual extraction",
+    "note": "Полное распределение ответов; версия обновлена в 09:41 по времени сайта."
+  },
+  {
+    "id": "P04",
+    "url": "https://amp.rbc.ru/rbcnews/finances/09/09/2024/66dad8849a79476ab5e6c53c",
+    "retrieved": "2026-12-11",
+    "evidence_type": "human-checked structured factual extraction",
+    "note": "17 из 30 дают 18, медиана сохраняется при любом заполнении двух неоднозначных ответов."
+  },
+  {
+    "id": "P05",
+    "url": "https://www.finam.ru/publications/item/zasedanie-tsb-po-stavke-uzhe-zavtra-chto-dumayut-analitiki-pryamo-seychas-20241024-1557/",
+    "retrieved": "2026-12-11",
+    "evidence_type": "human-checked structured factual extraction",
+    "note": "В таблице есть интервальные ответы. Точечную медиану не подставляем; допустимый интервал медианы 20–20,5."
+  },
+  {
+    "id": "P06",
+    "url": "https://www.investing.com/news/economy-news/russias-interest-rate-inflation-seen-higher-after-roubles-fall-reuters-poll-3751535",
+    "retrieved": "2026-12-11",
+    "evidence_type": "human-checked structured factual extraction",
+    "note": "12 ответов именно о декабрьской ставке. Доступно до t−7; обновлено 09:15 по времени сайта."
+  },
+  {
+    "id": "P07",
+    "url": "https://www.marketscreener.com/quote/currency/US-DOLLAR-RUSSIAN-ROUBLE--2370597/news/Russia-s-key-rate-seen-climbing-by-another-200-bps-to-23-48600284/",
+    "retrieved": "2026-12-11",
+    "evidence_type": "human-checked structured factual extraction",
+    "note": "23 из 27 дают 23; два ответа выше 23 без точного уровня. Время в Москве 17:21."
+  },
+  {
+    "id": "P08",
+    "url": "https://www.investing.com/news/economy-news/russian-central-bank-seen-keeping-key-rate-on-hold-at-21-reuters-poll-4076267",
+    "retrieved": "2026-12-11",
+    "evidence_type": "human-checked structured factual extraction",
+    "note": "Большинство за сохранение 21; семь за снижение. Обновлено 11:10 по времени сайта."
+  },
+  {
+    "id": "MOEX_FEES",
+    "url": "https://www.moex.com/ru/markets/money/rates/",
+    "retrieved": "2026-12-11",
+    "evidence_type": "raw HTML and text",
+    "note": "Current snapshot; historical effective date unknown"
+  },
+  {
+    "id": "NCC",
+    "url": "https://www.nationalclearingcentre.ru/rates/fondMarketRates",
+    "retrieved": "2026-12-11",
+    "evidence_type": "raw HTML",
+    "note": "Dynamic data requires separate request; no assumed haircut"
+  },
+  {
+    "id": "CBR_2024-07-26",
+    "url": "https://www.cbr.ru/press/event/?id=18870",
+    "retrieved": "2026-12-11",
+    "evidence_type": "official meeting decision",
+    "note": "Announced rate; effective date not encoded"
+  },
+  {
+    "id": "CBR_2024-09-13",
+    "url": "https://www.cbr.ru/eng/press/event/?id=20995",
+    "retrieved": "2026-12-11",
+    "evidence_type": "official meeting decision",
+    "note": "Announced rate; effective date not encoded"
+  },
+  {
+    "id": "CBR_2024-10-25",
+    "url": "https://www.cbr.ru/press/pr/?file=25102024_133000Key.htm",
+    "retrieved": "2026-12-11",
+    "evidence_type": "official meeting decision",
+    "note": "Announced rate; effective date not encoded"
+  },
+  {
+    "id": "CBR_2024-12-20",
+    "url": "https://www.cbr.ru/press/pr/?file=20122024_133000key.htm",
+    "retrieved": "2026-12-11",
+    "evidence_type": "official meeting decision",
+    "note": "Announced rate; effective date not encoded"
+  },
+  {
+    "id": "CBR_2025-06-06",
+    "url": "https://www.cbr.ru/press/PR/?file=06062025_133000key.htm",
+    "retrieved": "2026-12-11",
+    "evidence_type": "official meeting decision",
+    "note": "Announced rate; effective date not encoded"
+  },
+  {
+    "id": "SU26238RMFS4_2024-12-13",
+    "url": "https://iss.moex.com/iss/history/engines/stock/markets/bonds/boards/TQOB/securities/SU26238RMFS4.json?from=2024-12-13&till=2024-12-13",
+    "retrieved": "2026-12-11",
+    "evidence_type": "raw ISS JSON",
+    "note": "Historical close and accrued interest"
+  },
+  {
+    "id": "SU26238RMFS4_2024-12-12",
+    "url": "https://iss.moex.com/iss/history/engines/stock/markets/bonds/boards/TQOB/securities/SU26238RMFS4.json?from=2024-12-12&till=2024-12-12",
+    "retrieved": "2026-12-11",
+    "evidence_type": "raw ISS JSON",
+    "note": "Historical close and accrued interest"
+  },
+  {
+    "id": "SU26243RMFS4_2024-12-13",
+    "url": "https://iss.moex.com/iss/history/engines/stock/markets/bonds/boards/TQOB/securities/SU26243RMFS4.json?from=2024-12-13&till=2024-12-13",
+    "retrieved": "2026-12-11",
+    "evidence_type": "raw ISS JSON",
+    "note": "Historical close and accrued interest"
+  },
+  {
+    "id": "SU26243RMFS4_2024-12-12",
+    "url": "https://iss.moex.com/iss/history/engines/stock/markets/bonds/boards/TQOB/securities/SU26243RMFS4.json?from=2024-12-12&till=2024-12-12",
+    "retrieved": "2026-12-11",
+    "evidence_type": "raw ISS JSON",
+    "note": "Historical close and accrued interest"
+  },
+  {
+    "id": "NCC_HISTORY",
+    "url": "https://iss.moex.com/iss/rms/engines/stock/objects/marketrates.json?date=2024-12-12&start=10000",
+    "retrieved": "2026-12-11",
+    "evidence_type": "raw ISS JSON; all 12 pages retained",
+    "note": "2024-12-12; 11496 total market rows; 6 rows for selected OFZ"
+  }
+]
