@@ -14,7 +14,6 @@ def build():
     for pattern in (
         "output/pdf/echo.pdf",
         "output/pdf/presentation.pdf",
-        "output/pdf/defense.pdf",
         "src/echo/*.py",
         "report/verify_results.py",
         "report/analysis.py",

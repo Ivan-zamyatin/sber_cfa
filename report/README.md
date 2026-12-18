@@ -1,8 +1,8 @@
 # Эхо ставок
 
-[Записка](../output/pdf/echo.pdf) · [Презентация](../output/pdf/presentation.pdf) · [Ответы на вопросы](../output/pdf/defense.pdf) · [Ноутбук](../research.ipynb) · [Библиография](bibliography.bib)
+[Записка](../output/pdf/echo.pdf) · [Презентация](../output/pdf/presentation.pdf) · [Ноутбук](../research.ipynb) · [Библиография](bibliography.bib)
 
-Первые 10 страниц посвящены пяти рынкам, ликвидности, ожиданиям и балансу банка. Далее идут литература и пять приложений. Основные слайды и четыре резервных слайда собраны отдельно. Код и таблицы доступны в репозитории.
+Первые 10 страниц посвящены пяти рынкам, ликвидности, ожиданиям и балансу банка. Далее идут литература и пять приложений. В единой презентации 11 основных слайдов, 4 ответа на вопросы и список литературы. Код и таблицы доступны в репозитории.
 
 ## Проверка результатов
 
@@ -24,11 +24,11 @@
 
 ## Сборка только записки
 
-Запустите `make -C report article` при наличии готовых build/paper-*.pdf в report. В редакторе выберите pdfLaTeX → Biber → pdfLaTeX → pdfLaTeX для echo.tex. Нужны пакеты TeX Live pgf, cm-super, cyrillic, babel-russian и biblatex-apa. Используются стандартные шрифты LaTeX в T2A и T1. Для слайдов сохранён XeLaTeX.
+Запустите `make -C report article` при наличии готовых build/paper-*.pdf в report. В редакторе выберите pdfLaTeX → Biber → pdfLaTeX → pdfLaTeX для echo.tex. Нужны пакеты TeX Live pgf, cm-super, cyrillic, babel-russian и biblatex-apa. Используются стандартные шрифты LaTeX в T2A и T1. Для слайдов выполните `make -C report presentation` из корня или дважды запустите `pdflatex presentation.tex` в каталоге report.
 
 ## Полная сборка из корня репозитория
 
-Нужны Python 3.12, пакеты из requirements-products.lock, установленный проект, GNU Make, pdfLaTeX и XeLaTeX с русским babel, Times New Roman для графиков, Beamer, biblatex-apa, csquotes и Biber. В репозитории находятся тема HSE и шрифты. Для интерактивного запуска нужен Jupyter. Для пересчёта требуются data/clean, метаданные DataStore, data/metadata/alm_survey_key.csv и сохранённые outputs/joint/scores.csv и validation.csv.
+Нужны Python 3.12, пакеты из requirements-products.lock, установленный проект, GNU Make, pdfLaTeX с русским babel, Times New Roman для графиков, Beamer, biblatex-apa, csquotes и Biber. В репозитории находятся тема HSE и шрифты. Для интерактивного запуска нужен Jupyter. Для пересчёта требуются data/clean, метаданные DataStore, data/metadata/alm_survey_key.csv и сохранённые outputs/joint/scores.csv и validation.csv.
 
 ~~~sh
 source .venv-echo/bin/activate

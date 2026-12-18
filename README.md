@@ -1,7 +1,7 @@
 # ECHO · Трансмиссия ключевой ставки
 
 [![Тесты](https://github.com/Ivan-zamyatin/sber_cfa/actions/workflows/tests.yml/badge.svg)](https://github.com/Ivan-zamyatin/sber_cfa/actions/workflows/tests.yml)
-[**Статья**](output/pdf/echo.pdf) · [Презентация](output/pdf/presentation.pdf) · [Ответы на вопросы](output/pdf/defense.pdf) · [Ноутбук](research.ipynb) · [Данные](data/README.md)
+[**Статья**](output/pdf/echo.pdf) · [Презентация](output/pdf/presentation.pdf) · [Ноутбук](research.ipynb) · [Данные](data/README.md)
 
 Как быстро решение Банка России меняет стоимость денег для банка? ECHO прослеживает передачу ставки от резервов и однодневного фондирования к свопам, кривой ОФЗ, кредитам и вкладам. Практическая задача казначея состоит в выборе между фиксированной ставкой на месяц и ежедневным продлением РЕПО на 1 млрд рублей.
 
