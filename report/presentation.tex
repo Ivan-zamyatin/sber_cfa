@@ -4,39 +4,28 @@
 \usepackage[utf8]{inputenc}
 \usepackage[english,russian]{babel}
 \usepackage{booktabs}
-\usefonttheme[onlymath]{serif}
-\definecolor{HSEblue}{HTML}{123A72}
-\definecolor{ink}{HTML}{192B42}
-\setbeamercolor{normal text}{fg=ink}
-\setbeamercolor{structure}{fg=HSEblue}
-\setbeamercolor{frametitle}{fg=white,bg=HSEblue}
-\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\usetheme{Madrid}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
 \setbeamertemplate{navigation symbols}{}
-\setbeamertemplate{footline}{\hspace{8mm}\color{HSEblue}\scriptsize ECHO\quad\insertsection\hfill\insertframenumber{} / \inserttotalframenumber\hspace{8mm}\vskip5pt}
+\newcommand{\jump}[2]{\hyperlink{page.#1}{\ifnum\value{page}=#1\relax\textcolor{structure.fg}{\bfseries #2}\else\textcolor{black!55}{#2}\fi}}
+\setbeamertemplate{headline}{%
+\begin{beamercolorbox}[wd=\paperwidth,ht=3ex,dp=1.35ex,leftskip=3mm,rightskip=3mm]{normal text}
+\scriptsize\jump{1}{Эхо}\hfill\jump{2}{Вопросы}\hfill\jump{3}{Схема}\hfill\jump{4}{Данные}\hfill\jump{5}{Метод}\hfill\jump{6}{Отклик}\hfill\jump{7}{Сдвиг}\hfill\jump{8}{H2}\hfill\jump{9}{H1}\hfill\jump{10}{H3}\hfill\jump{11}{Баланс}\hfill\jump{12}{Выводы}\hfill\jump{13}{Лит.}\hfill\jump{14}{А1}\hfill\jump{15}{А2}\hfill\jump{16}{А3}\hfill\jump{17}{А4}
+\end{beamercolorbox}}
+\setbeamertemplate{page number in head/foot}{\ifnum\value{page}<13 \the\numexpr\value{page}-1\relax/11\else\ifnum\value{page}=13 Литература\else Приложение \the\numexpr\value{page}-13\relax/4\fi\fi}
 \newcommand{\study}{\href{https://github.com/Ivan-zamyatin/sber_cfa}{\underline{github.com/Ivan-zamyatin/sber\_cfa}}}
-\newcommand{\source}[1]{\par\medskip{\scriptsize\color{HSEblue}#1\par}}
+\newcommand{\source}[1]{\par\medskip{\scriptsize\color{structure.fg}#1\par}}
 \newcommand{\chart}[2]{\par{\centering\includegraphics[width=#1\linewidth]{build/#2.pdf}\par}}
-\newcommand{\key}[1]{\textbf{\color{HSEblue}#1}}
+\newcommand{\key}[1]{\textbf{\color{structure.fg}#1}}
 \renewcommand{\arraystretch}{1.2}
 \title{Эхо ставок}
-\author{Даниил Дашевский и Иван Замятин}
+\subtitle{Как ключевая ставка передаётся денежному рынку,\\ облигациям и банковским продуктам}
+\author[Д. Дашевский, И. Замятин]{Даниил Дашевский \and Иван Замятин}
+\institute[]{Кейс Сбера и СФА}
+\date{18 декабря 2026 года}
 \begin{document}
-{\setbeamercolor{background canvas}{bg=HSEblue}
-\begin{frame}[plain]
-\color{white}
-Кейс Сбера и СФА \hfill 18 декабря 2026 года
-\vfill
-{\Huge\bfseries Эхо ставок\par}
-\bigskip
-{\Large Как ключевая ставка передаётся денежному рынку,\\[3pt] облигациям и банковским продуктам\par}
-\bigskip
-\rule{.19\linewidth}{1pt}
-\medskip
-
-К пятой торговой дате однодневные ставки отражают около 70\% шага КС.
-\vfill
-{\large Даниил Дашевский\qquad Иван Замятин}
-\end{frame}}
+\begin{frame}[plain]\titlepage\end{frame}
 \section{Трансмиссия ключевой ставки}
 \begin{frame}{Как решение Банка России доходит до клиента?}
 \key{Ключевая ставка $\to$ деньги на один день $\to$ кривая ставок $\to$ баланс банка}
@@ -48,6 +37,27 @@
 \item[H3] Одинаково ли ожидания и премия за срок переносятся в новые кредиты и вклады?
 \end{description}
 \source{H2 и H3 уточнены после изучения данных. Для причинного вывода нужны независимые новости денежной политики.}
+\end{frame}
+\begin{frame}{Схема ОНДКП. От ключевой ставки к ставкам банка}
+\centering
+\resizebox{.98\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=.79cm,box/.style={draw=structure.fg,rounded corners=2pt,fill=structure.fg!5,line width=.45pt,align=center,inner sep=3pt,minimum height=6mm,font=\footnotesize},arr/.style={draw=structure.fg,-{Stealth[length=1.65mm]},line width=.48pt}]
+\node[box] (a) at (-3,0) {КС и процентный коридор};
+\node[box] (b) at (3,0) {Ликвидность и лимиты МБК};
+\node[box] (c) at (0,-1.15) {Предельная цена резервов};
+\node[box] (d) at (0,-2.3) {RUONIA и её динамика под $P$};
+\node[box] (e) at (-5.25,-3.6) {Ожидаемая стоимость O/N};
+\node[box] (f) at (0,-3.6) {Оценка OIS под $Q$};
+\node[box] (g) at (4.8,-3.6) {Цена риска};
+\node[box] (l) at (5.35,-2.3) {РЕПО и решение казначея};
+\node[box] (h) at (-5.25,-4.95) {Срочная премия OIS};
+\node[box] (i) at (0,-4.95) {IRS и базис ОФЗ};
+\node[box] (j) at (4.8,-4.95) {Рыночная база FTP};
+\node[box] (k) at (4.8,-6.1) {Кредиты и вклады};
+\foreach \x/\y in {a/c,b/c,c/d,d/e,d/f,d/l,g/f,e/h,f/h,f/i,i/j,j/k}
+  \draw[arr] (\x) -- (\y);
+\end{tikzpicture}}
+\source{Схема авторов по мотивам \href{https://www.cbr.ru/about_br/publ/ondkp/}{\underline{ОНДКП Банка России}}. $P$ описывает фактическую динамику ставки, $Q$ используется для оценки свопов.}
 \end{frame}
 \begin{frame}{У коротких ставок есть долгосрочная связь с КС}
 \begin{columns}[c,onlytextwidth]
@@ -75,7 +85,7 @@
 \item Сравниваем заданные даты с границами среднего спреда по Бай–Перрону. Для проверки наклона используем sup-Wald и окна по 24 заседания.
 \item Разлагаем кривую ОФЗ методом ACM. Перенос компонент в продукты оцениваем в месячной ARDL.
 \end{itemize}
-\source{Локальные проекции \foreignlanguage{english}{Jordà}, HAC(2). Шаг КС включает ожидаемую часть. Проверка с ROISfix приведена на слайде 12.}
+\source{Локальные проекции \foreignlanguage{english}{Jordà}, HAC(2). Шаг КС включает ожидаемую часть. Проверка с ROISfix приведена в \hyperlink{page.14}{\key{приложении А1}}.}
 \end{frame}
 \begin{frame}{Основная реакция видна на следующий день}
 \begin{columns}[c,onlytextwidth]
@@ -153,6 +163,23 @@
 \end{itemize}
 \source{Исследование и таблицы расчётов · \study{} · Источники и методика в приложениях к записке.}
 \end{frame}
+\section{Источники}
+\begin{frame}{Литература и материалы исследования}
+\small
+\begin{enumerate}
+\setlength{\itemsep}{5pt}
+\item Банк России (2026). \href{https://www.cbr.ru/about_br/publ/ondkp/}{\key{Основные направления единой государственной денежно-кредитной политики на 2027 год и период 2028 и 2029 годов.}}
+\item \foreignlanguage{english}{Adrian, T., Crump, R. K., \& Moench, E. (2013). \href{https://doi.org/10.1016/j.jfineco.2013.04.009}{\key{Pricing the term structure with linear regressions.}} \emph{Journal of Financial Economics, 110}(1), 110--138.}
+\item \foreignlanguage{english}{Brigo, D., \& Mercurio, F. (2006). \emph{Interest rate models: Theory and practice. With smile, inflation and credit.} Springer.}
+\item \foreignlanguage{english}{Kladívko, K., \& Rusý, T. (2023). \href{https://doi.org/10.1016/j.jempfin.2022.12.002}{\key{Maximum likelihood estimation of the Hull--White model.}} \emph{Journal of Empirical Finance, 70}, 227--247.}
+\item \foreignlanguage{english}{McLeay, M., Radia, A., \& Thomas, R. (2014). Money creation in the modern economy. \emph{Bank of England Quarterly Bulletin}, Q1.}
+\end{enumerate}
+\medskip
+\key{GitHub}\quad\study\quad
+\href{https://github.com/Ivan-zamyatin/sber_cfa/blob/main/output/pdf/echo.pdf}{\key{Полный отчёт}}
+\end{frame}
+\renewcommand{\appendixname}{Приложение}
+\appendix
 \section{Ответы на вопросы}
 
 \begin{frame}{Учитывал ли рынок решение заранее?}
@@ -201,20 +228,5 @@ RUSFAR &69,5&68,9&[44,7~–~93,2]\\
 \end{center}
 Знак меняется между квартальными спецификациями. В месячных оценках знак устойчив, значимость зависит от агрегации. Этот результат ограничивает применение сценария ЧПД для выбора хеджа.
 \source{HAC(6), поправка на четыре продукта внутри каждой спецификации. Интервалы условны на рассчитанных компонентах ACM.}
-\end{frame}
-\section{Источники}
-\begin{frame}{Литература и материалы исследования}
-\small
-\begin{enumerate}
-\setlength{\itemsep}{5pt}
-\item Банк России (2026). \href{https://www.cbr.ru/about_br/publ/ondkp/}{\key{Основные направления единой государственной денежно-кредитной политики на 2027 год и период 2028 и 2029 годов.}}
-\item \foreignlanguage{english}{Adrian, T., Crump, R. K., \& Moench, E. (2013). \href{https://doi.org/10.1016/j.jfineco.2013.04.009}{\key{Pricing the term structure with linear regressions.}} \emph{Journal of Financial Economics, 110}(1), 110--138.}
-\item \foreignlanguage{english}{Brigo, D., \& Mercurio, F. (2006). \emph{Interest rate models: Theory and practice. With smile, inflation and credit.} Springer.}
-\item \foreignlanguage{english}{Kladívko, K., \& Rusý, T. (2023). \href{https://doi.org/10.1016/j.jempfin.2022.12.002}{\key{Maximum likelihood estimation of the Hull--White model.}} \emph{Journal of Empirical Finance, 70}, 227--247.}
-\item \foreignlanguage{english}{McLeay, M., Radia, A., \& Thomas, R. (2014). Money creation in the modern economy. \emph{Bank of England Quarterly Bulletin}, Q1.}
-\end{enumerate}
-\medskip
-\key{GitHub}\quad\study\quad
-\href{https://github.com/Ivan-zamyatin/sber_cfa/blob/main/output/pdf/echo.pdf}{\key{Полный отчёт}}
 \end{frame}
 \end{document}
